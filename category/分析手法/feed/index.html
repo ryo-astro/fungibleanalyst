@@ -1,0 +1,3624 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	
+	xmlns:georss="http://www.georss.org/georss"
+	xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+	>
+
+<channel>
+	<title>分析手法 &#8211; Fungible Analyst</title>
+	<atom:link href="http://fungibleanalyst.com/category/%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/feed/" rel="self" type="application/rss+xml" />
+	<link>http://fungibleanalyst.com</link>
+	<description>データドリブンなWeb3.0</description>
+	<lastBuildDate>Wed, 21 Dec 2022 12:18:11 +0000</lastBuildDate>
+	<language>ja</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.0</generator>
+
+<image>
+	<url>https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/cropped-スクリーンショット-2022-07-28-13.13.48.png?fit=32%2C32</url>
+	<title>分析手法 &#8211; Fungible Analyst</title>
+	<link>http://fungibleanalyst.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">209037772</site>	<item>
+		<title>【Flipside Crypto】オンチェーン分析でDEX(分散型取引所)の取引量を可視化する</title>
+		<link>http://fungibleanalyst.com/flipsidecrypto-ethereum-core-tables-walkthrough/</link>
+					<comments>http://fungibleanalyst.com/flipsidecrypto-ethereum-core-tables-walkthrough/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Wed, 21 Dec 2022 12:12:29 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[DEX]]></category>
+		<category><![CDATA[Flipside]]></category>
+		<category><![CDATA[Sushiswap]]></category>
+		<category><![CDATA[Web3]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=597</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/ブログコンテンツ-2.png?fit=960%2C540" class="webfeedsFeaturedVisual" /></p>本記事では、Flipside Cryptoのバウンティプログラムの課題を題材として、DEX（分散型取引所）のスワップ量に関するオンチェーン分析の方法を解説します。Flipside Cryptoのプラットフォーム上でバウン [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/ブログコンテンツ-2.png?fit=960%2C540" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">本記事では、Flipside Cryptoのバウンティプログラムの課題を題材として、DEX（分散型取引所）のスワップ量に関するオンチェーン分析の方法を解説します。Flipside Cryptoのプラットフォーム上でバウンティプログラムの課題提出までの方法についても併せて解説していこうと思います。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">本記事を読むことで以下について知ることができます。</p>
+
+
+
+<ul class="wp-block-list">
+<li>バウンティプログラムとは何か</li>
+
+
+
+<li>バウンティプログラムの解答の作成方法</li>
+
+
+
+<li>バウンティプログラムの解答の提出方法</li>
+</ul>
+</div>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoとは何かについては以下の記事で詳細を解説していますので合わせてご覧ください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/icatch.png?fit=300%2C149&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/howtouse-flipsidecrypto/">ブロックチェーン分析で稼ぐ？Flipside Cryptoで暗号資産を獲得しよう</a>
+						<span class="p-blogCard__excerpt">この記事ではブロックチェーンデータの分析プラットフォームの1つであるFlipside Cryptoの概要と使い方について紹介します。その他の分析プラットフォームについては以&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<p class="wp-block-paragraph">それでは早速解説していきましょう。</p>
+
+
+
+<h2 class="wp-block-heading">バウンティプログラムとは何か</h2>
+
+
+
+<p class="wp-block-paragraph">オンチェーン分析プラットフォームであるFlipside Cryptoの最大の特徴は、分析によってバウンティ（懸賞金）を得られることです。各ブロックチェーンプロジェクトは大量のトランザクションの中から洞察を得るために、Flipside Cryptoのプラットフォーム上に懸賞金つきの課題を提示し、分析者はその課題に対してFlipside Cryptoの分析ツールを使用しながら解答を作成します。優秀なダッシュボードを作成した分析者に暗号資産による懸賞金が付与される仕組みとなっています。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph"><strong>バウンティプログラムを探す</strong></p>
+
+
+
+<p class="wp-block-paragraph">毎週コミュニティメンバーから質問を募集しており、懸賞金付きのバウンティプログラムが作成されます。質問の回答のために優秀なダッシュボードで作成したアナリストには報奨金が与えられます。</p>
+</div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph"><strong>課題に回答する</strong></p>
+
+
+
+<p class="wp-block-paragraph">すべての課題には、Flipside Cryptoの無料のオンチェーンデータセットを使用して解決する必要があります。Flipsideの無料オンチェーンデータにアクセスし、分析結果をダッシュボードでまとめます。</p>
+</div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph"><strong>回答結果を提出する</strong></p>
+
+
+
+<p class="wp-block-paragraph">ダッシュボードが完成したら、プロジェクトページにあるフォームを使用して送信してください。過去の懸賞金が付与されたダッシュボードを参考にすることもできます。</p>
+</div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph"><strong>暗号資産を稼ぐ</strong></p>
+
+
+
+<p class="wp-block-paragraph">ダッシュボードが期限内に提出され基準を満たしていれば、暗号資産で報酬が支払われます。質問に対するダッシュボードの最優秀賞とそれに付随する特別報酬を手にすることもできます。</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">バウンティプログラムの解答の作成方法</h2>
+
+
+
+<p class="wp-block-paragraph">ここからはバウンティププログラムの質問に解答するために、ダッシュボードを作成してみましょう。今回対象とする質問は「Ethereum Educational Bounties: Ethereum_Core Tables Walkthrough」というタイトルの課題になります。こちらは誰でも参加可能な初級者用の常設プログラムです。そのため、懸賞金はついていませんが、中級や上級レベルの質問に回答していくために多くのことを学ぶことができるものになります。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">以下のリンクから確認できます。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -external" data-type="type3" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">Flipside</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/flipsidecrypto.xyz/og/index.png?resize=320%2C180&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"  data-recalc-dims="1"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://flipsidecrypto.xyz/drops/ethereum-educational-bounties-ethereum_core-tables-walkthrough-723fa9" target="_blank" rel="noopener noreferrer">Flipside — Curated Data. Agents as a Service.</a>
+						<span class="p-blogCard__excerpt">Enterprise-grade blockchain data + AI agents that deploy wherever your team works.</span>					</div>
+				</div>
+			</div>
+		</div></div>
+
+
+
+<h3 class="has-text-align-left is-style-default wp-block-heading">0. 課題を確認する</h3>
+
+
+
+<p class="wp-block-paragraph">まずは課題を確認します。</p>
+
+
+
+<div class="swell-block-capbox cap_box is-style-inner"><div class="cap_box_ttl"><span>課題</span></div><div class="cap_box_content">
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph"><em>By using the ethereum_core tables, create the analysis to visualize the amount of WBTC swapped and count of swaps for WBTC-WETH pool on Sushiswap from <strong>April 1 &#8211; April 15, 2022</strong></em></p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;&nbsp;&#8211; the WBTC-WETH pool on Sushiswap’s contract address is <code>0xceff51756c56ceffca006cd410b03ffc46dd3a58</code></p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;&nbsp;&nbsp;&nbsp;&#8211; Does this pool have more or less swap volume as compared to WETH-USDC?</p>
+</div>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+
+
+
+<p class="wp-block-paragraph">ethereum_core テーブルを使用して、2022/04/01-04/15間においてSushiSwapでのWBTC-WETH プールの日別スワップ量とスワップ回数を可視化する分析を実施します。</p>
+
+
+
+<ul class="wp-block-list">
+<li>SushiSwapでのWBTC-WETH プールのアドレスは<code>0xceff51756c56ceffca006cd410b03ffc46dd3a58</code></li>
+
+
+
+<li>&nbsp;WBTC-WETHプールのスワップ量とスワップ回数はWETH-USDCプールと比較すると多いか少ないか</li>
+</ul>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">課題の要点は、<strong>「2022/04/01-04/15におけるSushiswapのWBTC-WETHプールとWETH-USDCプールの日毎のスワップ量とスワップ回数を可視化し、どちらが多いかを明らかにする」</strong>ということであり、データの抽出にはETHEREUM_CORE内テーブルが使用できるようです。</p>
+
+
+
+<p class="wp-block-paragraph">WETH-USDCプールにおける分析は以下の記事で詳細を解説しています。Flipside Cryptoで初めてオンチェーン分析を始める人は、まずはこちらの記事から読むことをお勧めします。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/11/スクリーンショット-2022-11-04-14.25.59.png?fit=300%2C168&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/flipsidecrypto-tutorial/">【Flipside Crypto】オンチェーン分析ツールを使ったEthereumのデータ分析方法を徹底解説</a>
+						<span class="p-blogCard__excerpt">本記事では、オンチェーン分析プラットフォームである”Flipside Crypto”を使用し、Ethereumのブロックチェーンに記録されたトランザクションデータの分析方法について解&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h3 class="wp-block-heading">1. SushiSwapのWBTC-WETHプールのスワップイベントを抽出する</h3>
+
+
+
+<p class="wp-block-paragraph">SushiSwapの取引データから対象データを抽出する方法を解説します。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+   *
+SELECT
+   block_number,
+   block_timestamp,
+   tx_hash,
+   event_index,
+   contract_address,
+   event_name,
+   event_inputs,
+   event_inputs :amount0In :: INTEGER AS amount0In,
+   event_inputs :amount0Out :: INTEGER AS amount0Out,
+   event_inputs :amount1In :: INTEGER AS amount1In,
+   event_inputs :amount1Out :: INTEGER AS amount1Out,
+   event_inputs :sender :: STRING AS sender,
+   event_inputs :to :: STRING AS to_address
+FROM
+   ETHEREUM.CORE.FACT_EVENT_LOGS
+WHERE
+   block_timestamp BETWEEN &#39;2022-04-01 00:00:00&#39; AND &#39;2022-04-15 23:59:59&#39;
+   AND contract_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)  -- the WBTC-WETH pool on Sushiswap’s contract address
+   AND event_name IN (&#39;Swap&#39;)
+;</code></pre></div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">ここでは3つの条件をもとにデータのフィルタリングを行ないます。</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong><em>block_timestamp</em></strong>：トランザクションの発生時刻であり、2022/04/01-04/15の期間のデータを指定します。</li>
+
+
+
+<li><em><strong>contract_address</strong></em>：取引時のアドレスであり、SushiSwapのWBTC-WETHプールのアドレスを指定します。</li>
+
+
+
+<li><strong><em>event_name</em>：</strong>トランザクションのイベントタイプであり、スワップを指定しています。</li>
+</ul>
+</div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">EVENT_INPUTSカラム内はJSON形式でデータが格納されているため、以下の式を使用して処理します。</p>
+
+
+
+<p class="wp-block-paragraph"><em>&lt;COLUMN_NAME>:&lt;FIELD_NAME>::&lt;FIELD_FORMAT> AS &lt;FIELD_NAME></em></p>
+
+
+
+<p class="wp-block-paragraph">現段階ではamount0とamount1のどちらがWBTCとWETHに対応するのかは不明であるため、調査が必要です。</p>
+</div>
+
+
+
+<h3 class="wp-block-heading">2. トークン詳細情報を収集する</h3>
+
+
+
+<p class="wp-block-paragraph">amount0とamount1のどちらがWBTCとWETHに対応するかを調べたいと思います。　</p>
+
+
+
+<p class="wp-block-paragraph">DIM_DEX_LIQUIDITY_POOLSテーブルで、流動性プールに関する詳細情報を調べることができます。また、DIM_CONTRACTSテーブルで各トークンの小数点の桁数も調べておきます。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>-- SushiswapのWBTC-WETHプールのメタデータを取得する
+WITH wbtc_pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM.CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)
+)
+-- 各トークンの小数点桁数を取得する
+SELECT
+	address, symbol, decimals
+FROM
+	ETHEREUM.CORE.DIM_CONTRACTS
+WHERE
+	address = (SELECT  LOWER(token1) FROM wbtc_pools)
+  OR address = (SELECT LOWER(token0) FROM wbtc_pools)
+;</code></pre></div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<div class="wp-block-group is-stack is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">出力結果</p>
+
+
+<div class="c-scrollHint"><span>スクロールできます <i class="icon-more_arrow"></i></span></div>
+<figure data-table-scrollable="both" class="wp-block-table is-style-simple has-small-font-size"><table style="--table-width:1200px;"><tbody><tr><td>ADDRESS</td><td>SYMBOL</td><td>DECIMALS</td></tr><tr><td>0x2260fac5e5542a773aa44fbcfedf7c193bc2c599</td><td>WBTC</td><td>8</td></tr><tr><td>0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2</td><td>WETH</td><td>18</td></tr></tbody></table></figure>
+</div>
+
+
+
+<p class="wp-block-paragraph">以上からWBTCが8桁、WETHが18桁目に小数点が付くことがわかりました。</p>
+</div>
+
+
+
+<h3 class="wp-block-heading">3. ベーステーブルを作成する</h3>
+
+
+
+<p class="wp-block-paragraph">必要なデータが揃ったので集約するためのベーステーブルを作成しましょう。以下のコードでWBTCという名前のテーブルを作成します。WBTCの部分をUSDCに書き換えることでWETH-USDCプールを対象としたベーステーブルが作成できます。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>-- スワップイベントのトランザクションデータを取得する
+WITH wbtc_swaps AS (
+  SELECT
+     block_number,
+     block_timestamp,
+     tx_hash,
+     event_index,
+     contract_address,
+     event_name,
+     -- event_inputs,
+     event_inputs :amount0In :: INTEGER AS amount0In,
+     event_inputs :amount0Out :: INTEGER AS amount0Out,
+     event_inputs :amount1In :: INTEGER AS amount1In,
+     event_inputs :amount1Out :: INTEGER AS amount1Out,
+     event_inputs :sender :: STRING AS sender,
+     event_inputs :to :: STRING AS to_address
+  FROM
+     ETHEREUM.CORE.FACT_EVENT_LOGS
+  WHERE
+     block_timestamp BETWEEN &#39;2022-04-01 00:00:00&#39; AND &#39;2022-04-15 23:59:59&#39;
+     AND contract_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)  -- the WBTC-WETH pool on Sushiswap’s contract address
+     AND event_name IN (&#39;Swap&#39;)
+),
+-- SushiswapのWBTC-WETHプールのメタデータを取得する
+wbtc_pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM.CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)
+),
+-- 各トークンの小数点桁数を取得する
+wbtc_dicimals AS(
+  SELECT
+  	address, symbol, decimals
+  FROM
+  	ETHEREUM.CORE.DIM_CONTRACTS
+  WHERE
+  	address = (SELECT  LOWER(token1) FROM wbtc_pools)
+    OR address = (SELECT LOWER(token0) FROM wbtc_pools)
+),
+-- 各トークンの小数点桁数を結合する
+wbtc_pool_token_details AS (
+  SELECT
+  	pool_name, pool_address, token0, token1,
+    token0.symbol AS token0symbol,
+    token1.symbol AS token1symbol,
+    token0.decimals AS token0decimals,
+    token1.decimals AS token1decimals
+  FROM
+  	wbtc_pools
+  LEFT JOIN wbtc_dicimals AS token0
+  ON token0.address = token0
+  LEFT JOIN wbtc_dicimals AS token1
+  ON token1.address = token1
+),
+-- トランザクションデータにメタデータを結合する
+wbtc_swaps_contract_details AS (
+  SELECT
+    block_number,
+    block_timestamp,
+    tx_hash,
+    event_index,
+    contract_address,
+    amount0In,
+    amount0Out,
+    amount1In,
+    amount1Out,
+    sender,
+    to_address,
+    pool_name,
+    pool_address,
+    token0,
+    token1,
+    token0symbol,
+    token1symbol,
+    token0decimals,
+    token1decimals
+  FROM
+    wbtc_swaps
+    LEFT JOIN wbtc_pool_token_details
+    ON contract_address = pool_address
+),
+-- 各トークンの小数点を指定した桁数に変換する
+wbtc_final_details AS (
+  SELECT
+    pool_name,
+    pool_address,
+    block_number,
+    block_timestamp,
+    tx_hash,
+    amount0In / pow(10, token0decimals) AS amount0In_ADJ,
+    amount0Out / pow(10, token0decimals) AS amount0Out_ADJ,
+    amount1In / pow(10, token1decimals) AS amount1In_ADJ,
+    amount1Out / pow(10, token1decimals) AS amount1Out_ADJ,
+    token0symbol,
+    token1symbol
+  FROM
+  	wbtc_swaps_contract_details
+)
+-- 集約する
+SELECT
+  DATE_TRUNC(&#39;day&#39;, block_timestamp) AS DATE,
+  COUNT(tx_hash) AS wbtc_swap_count,
+  SUM(amount0In_ADJ) + SUM(amount0Out_ADJ) AS wbtc_vol
+FROM
+  wbtc_final_details
+GROUP BY DATE
+;</code></pre></div>
+
+
+
+<h3 class="wp-block-heading">4. データを集約する</h3>
+
+
+
+<p class="wp-block-paragraph">最後にWBTCとUSDCの二つのベーステーブルを結合します。最終的に完成したクエリが以下です。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>-- スワップイベントのトランザクションデータを取得する
+WITH wbtc_swaps AS (
+  SELECT
+     block_number,
+     block_timestamp,
+     tx_hash,
+     event_index,
+     contract_address,
+     event_name,
+     -- event_inputs,
+     event_inputs :amount0In :: INTEGER AS amount0In,
+     event_inputs :amount0Out :: INTEGER AS amount0Out,
+     event_inputs :amount1In :: INTEGER AS amount1In,
+     event_inputs :amount1Out :: INTEGER AS amount1Out,
+     event_inputs :sender :: STRING AS sender,
+     event_inputs :to :: STRING AS to_address
+  FROM
+     ETHEREUM.CORE.FACT_EVENT_LOGS
+  WHERE
+     block_timestamp BETWEEN &#39;2022-04-01 00:00:00&#39; AND &#39;2022-04-15 23:59:59&#39;
+     AND contract_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)  -- the WBTC-WETH pool on Sushiswap’s contract address
+     AND event_name IN (&#39;Swap&#39;)
+),
+-- SushiswapのWBTC-WETHプールのメタデータを取得する
+wbtc_pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM.CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0xceff51756c56ceffca006cd410b03ffc46dd3a58&#39;)
+),
+-- 各トークンの小数点桁数を取得する
+wbtc_dicimals AS(
+  SELECT
+  	address, symbol, decimals
+  FROM
+  	ETHEREUM.CORE.DIM_CONTRACTS
+  WHERE
+  	address = (SELECT  LOWER(token1) FROM wbtc_pools)
+    OR address = (SELECT LOWER(token0) FROM wbtc_pools)
+),
+-- 各トークンの小数点桁数を結合する
+wbtc_pool_token_details AS (
+  SELECT
+  	pool_name, pool_address, token0, token1,
+    token0.symbol AS token0symbol,
+    token1.symbol AS token1symbol,
+    token0.decimals AS token0decimals,
+    token1.decimals AS token1decimals
+  FROM
+  	wbtc_pools
+  LEFT JOIN wbtc_dicimals AS token0
+  ON token0.address = token0
+  LEFT JOIN wbtc_dicimals AS token1
+  ON token1.address = token1
+),
+-- トランザクションデータにメタデータを結合する
+wbtc_swaps_contract_details AS (
+  SELECT
+    block_number,
+    block_timestamp,
+    tx_hash,
+    event_index,
+    contract_address,
+    amount0In,
+    amount0Out,
+    amount1In,
+    amount1Out,
+    sender,
+    to_address,
+    pool_name,
+    pool_address,
+    token0,
+    token1,
+    token0symbol,
+    token1symbol,
+    token0decimals,
+    token1decimals
+  FROM
+    wbtc_swaps
+    LEFT JOIN wbtc_pool_token_details
+    ON contract_address = pool_address
+),
+-- 各トークンの小数点を指定した桁数に変換する
+wbtc_final_details AS (
+  SELECT
+    pool_name,
+    pool_address,
+    block_number,
+    block_timestamp,
+    tx_hash,
+    amount0In / pow(10, token0decimals) AS amount0In_ADJ,
+    amount0Out / pow(10, token0decimals) AS amount0Out_ADJ,
+    amount1In / pow(10, token1decimals) AS amount1In_ADJ,
+    amount1Out / pow(10, token1decimals) AS amount1Out_ADJ,
+    token0symbol,
+    token1symbol
+  FROM
+  	wbtc_swaps_contract_details
+),
+-- 集約する
+wbtc AS (
+  SELECT
+   DATE_TRUNC(&#39;day&#39;, block_timestamp) AS DATE,
+   COUNT(tx_hash) AS wbtc_swap_count,
+   SUM(amount0In_ADJ) + SUM(amount0Out_ADJ) AS wbtc_vol
+  FROM
+   wbtc_final_details
+  GROUP BY DATE
+  ),
+
+
+  
+-- スワップイベントのトランザクションデータを取得する
+usdc_swaps AS (
+  SELECT
+     block_number,
+     block_timestamp,
+     tx_hash,
+     event_index,
+     contract_address,
+     event_name,
+     -- event_inputs,
+     event_inputs :amount0In :: INTEGER AS amount0In,
+     event_inputs :amount0Out :: INTEGER AS amount0Out,
+     event_inputs :amount1In :: INTEGER AS amount1In,
+     event_inputs :amount1Out :: INTEGER AS amount1Out,
+     event_inputs :sender :: STRING AS sender,
+     event_inputs :to :: STRING AS to_address
+  FROM
+     ETHEREUM.CORE.FACT_EVENT_LOGS
+  WHERE
+     block_timestamp BETWEEN &#39;2022-04-01 00:00:00&#39; AND &#39;2022-04-15 23:59:59&#39;
+     AND contract_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)  -- the WBTC-WETH pool on Sushiswap’s contract address
+     AND event_name IN (&#39;Swap&#39;)
+),
+-- SushiswapのWBTC-WETHプールのメタデータを取得する
+usdc_pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM.CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)
+),
+-- 各トークンの小数点桁数を取得する
+usdc_dicimals AS(
+  SELECT
+  	address, symbol, decimals
+  FROM
+  	ETHEREUM.CORE.DIM_CONTRACTS
+  WHERE
+  	address = (SELECT  LOWER(token1) FROM usdc_pools)
+    OR address = (SELECT LOWER(token0) FROM usdc_pools)
+),
+-- 各トークンの小数点桁数を結合する
+usdc_pool_token_details AS (
+  SELECT
+  	pool_name, pool_address, token0, token1,
+    token0.symbol AS token0symbol,
+    token1.symbol AS token1symbol,
+    token0.decimals AS token0decimals,
+    token1.decimals AS token1decimals
+  FROM
+  	usdc_pools
+  LEFT JOIN usdc_dicimals AS token0
+  ON token0.address = token0
+  LEFT JOIN usdc_dicimals AS token1
+  ON token1.address = token1
+),
+-- トランザクションデータにメタデータを結合する
+usdc_swaps_contract_details AS (
+  SELECT
+    block_number,
+    block_timestamp,
+    tx_hash,
+    event_index,
+    contract_address,
+    amount0In,
+    amount0Out,
+    amount1In,
+    amount1Out,
+    sender,
+    to_address,
+    pool_name,
+    pool_address,
+    token0,
+    token1,
+    token0symbol,
+    token1symbol,
+    token0decimals,
+    token1decimals
+  FROM
+    usdc_swaps
+    LEFT JOIN usdc_pool_token_details
+    ON contract_address = pool_address
+),
+-- 各トークンの小数点を指定した桁数に変換する
+usdc_final_details AS (
+  SELECT
+    pool_name,
+    pool_address,
+    block_number,
+    block_timestamp,
+    tx_hash,
+    amount0In / pow(10, token0decimals) AS amount0In_ADJ,
+    amount0Out / pow(10, token0decimals) AS amount0Out_ADJ,
+    amount1In / pow(10, token1decimals) AS amount1In_ADJ,
+    amount1Out / pow(10, token1decimals) AS amount1Out_ADJ,
+    token0symbol,
+    token1symbol
+  FROM
+  	usdc_swaps_contract_details
+),
+
+-- 集約する
+usdc AS (
+  SELECT
+   DATE_TRUNC(&#39;day&#39;, block_timestamp) AS DATE,
+   COUNT(tx_hash) AS usdc_swap_count,
+   SUM(amount0In_ADJ) + SUM(amount0Out_ADJ) AS usdc_vol
+  FROM
+   usdc_final_details
+  GROUP BY DATE
+  )
+
+-- 2つのテーブルを結合する
+SELECT
+  wbtc.DATE, 
+  wbtc.WBTC_SWAP_COUNT,
+  wbtc.WBTC_VOL,
+  usdc.USDC_SWAP_COUNT,
+  usdc.USDC_VOL
+FROM
+  wbtc
+LEFT JOIN usdc
+  ON wbtc.DATE = usdc.DATE
+ORDER BY wbtc.DATE ASC
+;</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">クエリについては以下のページで公開しています。<br><a href="https://app.flipsidecrypto.com/velocity/queries/102d96f4-5dcf-4562-b6b3-653b8fe83fe2" target="_blank" rel="noreferrer noopener">https://app.flipsidecrypto.com/velocity/queries/102d96f4-5dcf-4562-b6b3-653b8fe83fe2</a></p>
+
+
+
+<h3 class="wp-block-heading">5. 可視化する</h3>
+
+
+
+<p class="wp-block-paragraph">まずはスワップボリュームからみてみましょう。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="301" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49-1024x301.png?resize=1024%2C301&#038;ssl=1" alt="" class="wp-image-609" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49.png?resize=1024%2C301 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49.png?resize=300%2C88 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49.png?resize=768%2C226 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49.png?resize=1536%2C451 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.41.49.png?resize=2048%2C601 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<p class="wp-block-paragraph">X軸に日付、Y軸に取引量を指定しました。WBTCとUSDCのスワップ量を同時に見るために、Y軸はログスケールにしています。USDCと比較するとWBTCの取引量が明らかに小さいことがわかります。</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="301" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29-1024x301.png?resize=1024%2C301&#038;ssl=1" alt="" class="wp-image-610" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29.png?resize=1024%2C301 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29.png?resize=300%2C88 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29.png?resize=768%2C226 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29.png?resize=1536%2C451 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.42.29.png?resize=2048%2C601 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<p class="wp-block-paragraph">スワップ回数もUSDCと比較するとWBTCが少ないですね。</p>
+
+
+
+<h3 class="wp-block-heading">6. ダッシュボードを作成する</h3>
+
+
+
+<p class="wp-block-paragraph">以上の結果をダッシュボードにまとめました。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">以下から公開したダッシュボードにアクセスできますので、ぜひ参考にしてみてください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -external -noimg" data-type="type3" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+										<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://app.flipsidecrypto.com/dashboard/ethereum-educational-bounties-ethereum-core-tables-walkthrough-YxOhbj" target="_blank" rel="noopener noreferrer">Just a moment&#8230;</a>
+						<span class="p-blogCard__excerpt"></span>					</div>
+				</div>
+			</div>
+		</div></div>
+
+
+
+<h2 class="wp-block-heading">Flipside Cryptoに提出しよう</h2>
+
+
+
+<p class="wp-block-paragraph">ダッシュボードが完成したら、ようやく提出ができます。ダッシュボードの公開URLと自身のウォレットアドレスを入力し、Submitをクリックすることで提出できます。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="431" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25-1024x431.png?resize=1024%2C431&#038;ssl=1" alt="" class="wp-image-612" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25.png?resize=1024%2C431 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25.png?resize=300%2C126 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25.png?resize=768%2C323 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25.png?resize=1536%2C647 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/12/スクリーンショット-2022-12-21-20.46.25.png?resize=2048%2C862 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<h1 class="wp-block-heading">最後に</h1>
+
+
+
+<p class="wp-block-paragraph">今回はFlipside Cryptoのバウンティプログラムで解答のためのダッシュボードを作成し提出するまでの方法について解説しました。FlipsideCryptoには懸賞金が獲得できるバウンティプロジェクトが常時公開されているため、ぜひチャレンジしてみてください。</p>
+
+
+
+<p class="wp-block-paragraph">本メディアでは継続的にFlipsideCryptoなどのオンチェーン分析ツールやweb3に関するデータ分析の情報を発信しています。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/flipsidecrypto-ethereum-core-tables-walkthrough/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">597</post-id>	</item>
+		<item>
+		<title>【Flipside Crypto】オンチェーン分析ツールを使ったEthereumのデータ分析方法を徹底解説</title>
+		<link>http://fungibleanalyst.com/flipsidecrypto-tutorial/</link>
+					<comments>http://fungibleanalyst.com/flipsidecrypto-tutorial/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Fri, 04 Nov 2022 05:23:20 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[Ethereum]]></category>
+		<category><![CDATA[Flipside]]></category>
+		<category><![CDATA[Sushiswap]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=561</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/11/スクリーンショット-2022-11-04-14.25.59.png?fit=1024%2C573" class="webfeedsFeaturedVisual" /></p>本記事では、オンチェーン分析プラットフォームである”Flipside Crypto”を使用し、Ethereumのブロックチェーンに記録されたトランザクションデータの分析方法について解説していこうと思います。 本記事を読む [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/11/スクリーンショット-2022-11-04-14.25.59.png?fit=1024%2C573" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">本記事では、オンチェーン分析プラットフォームである”Flipside Crypto”を使用し、Ethereumのブロックチェーンに記録されたトランザクションデータの分析方法について解説していこうと思います。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">本記事を読むことで以下について知ることができます。</p>
+
+
+
+<ul class="is-style-index wp-block-list">
+<li>Flipside Cryptoとは何か</li>
+
+
+
+<li>Flipside Cryptoの使い方</li>
+
+
+
+<li>オンチェーン分析の始め方</li>
+</ul>
+</div>
+
+
+
+<p class="wp-block-paragraph">それでは早速解説していきましょう！</p>
+
+
+
+<h2 class="is-style-default wp-block-heading">Flipside Cryptoとは？</h2>
+
+
+
+<figure class="wp-block-image is-resized"><a href="https://flipsidecrypto.xyz/" target="_blank" rel="noreferrer noopener"><img decoding="async" src="https://i0.wp.com/blog.flipsidecrypto.com/wp-content/uploads/2020/10/fs-logo-black.png?fit=1018%2C152&amp;ssl=1" alt="QuarkChain On Marketing And the Art of Storytelling - On the Flipside" width="509" height="76"/></a><figcaption class="wp-element-caption"><a href="https://flipsidecrypto.xyz/" target="_blank" rel="noreferrer noopener">https://flipsidecrypto.xyz/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoはブロックチェーン分析プラットフォームの一つであり、様々な暗号プロジェクトが持つ課題をデータ分析によって明らかにし、分析によって得られたインサイトをコミュニティー内で共有することを目指しています。分析者はFlipside Cryptoのプラットフォーム上で提示される課題に対して、SQLクエリを使用したデータ分析とダッシュボード作成を行い、バウンティ（懸賞金）を得ることができます。分析者はバウンティ獲得のために質の高いデータ分析を行い、各暗号プロジェクトは成長のためのインサイトを迅速に得ることができる双方にメリットのある仕組みとなっています。</p>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoでは常時10個程度のバウンティプロジェクトがオープンとなっており、バウンティ獲得に向けて誰でもいつでも参加可能です。課題の難易度に合わせてBeginner（初級）・ Intermediate（中級）・ Advances（上級）の3段階に区分されているため、まずはBeginnerの課題から取り組むといいでしょう。</p>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoの詳細はこちらの記事で詳しく解説しています。ぜひご覧ください！</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/icatch.png?fit=300%2C149&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/howtouse-flipsidecrypto/">ブロックチェーン分析で稼ぐ？Flipside Cryptoで暗号資産を獲得しよう</a>
+						<span class="p-blogCard__excerpt">この記事ではブロックチェーンデータの分析プラットフォームの1つであるFlipside Cryptoの概要と使い方について紹介します。その他の分析プラットフォームについては以&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h2 class="wp-block-heading">まずはチュートリアルからオンチェーン分析を始めよう</h2>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoでは誰もがいつからでもバウンティの課題に取り組むことができますが、分析ツールの使用に慣れてない人にとってはBeginnerレベルの課題でさえも取り組むハードルが高いでしょう。そこで、Flipside Cryptoには分析チュートリアルが用意されており、初めてオンチェーン分析に取り組む人はこちらから取り組んでみてはいかがでしょうか。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">以下のリンクからチュートリアルの内容を確認することができます。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -external" data-type="type3" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">teamflipside on Notion</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://teamflipside.notion.site/image/https%3A%2F%2Flh4.googleusercontent.com%2FmBOlVpkBNVLXvEz_2q51B0AmWvfELQpAYGRgCOplkJViZGQ4DcWuvHEY2-Q6q9DPk78D1Hla_2zRz_E95nvKYf1FXnV0NGBLCAAeu89CQuww3rIl7ZAyQlBFwvwvtzbRsrdpp3F2?table=block&#038;id=793346f2-734e-4a09-aee8-e464d1cb2474&#038;width=2000&#038;userId=&#038;cache=v2&#038;imgBuildSrc=pageMetadataCover" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://teamflipside.notion.site/Ethereum-1-Ethereum_Core-Table-Walkthough-Swaps-290ad820a4724c2b97425da1b948ed51" target="_blank" rel="noopener noreferrer">[Ethereum] 1. Ethereum.Core Table Walkthough: Swaps  | Notion</a>
+						<span class="p-blogCard__excerpt">Welcome aboard! You’ve landed on one of our evergreen education bounties &#8211; open for everyone at anytime. </span>					</div>
+				</div>
+			</div>
+		</div></div>
+
+
+
+<p class="wp-block-paragraph">ここからはチュートリアルの内容に沿って、オンチェーン分析の方法について解説していこうと思います！<br></p>
+
+
+
+<h3 class="wp-block-heading">0. 課題を確認する</h3>
+
+
+
+<p class="wp-block-paragraph">まずは本チュートリアルの課題を確認します。</p>
+
+
+
+<div class="swell-block-capbox cap_box is-style-inner"><div class="cap_box_ttl"><span>課題</span></div><div class="cap_box_content">
+<p class="wp-block-paragraph"><em>Visualize the amount of USDC swapped and count of swaps in the USDC-WETH SushiSwap pool by day in the past 7 days using the fact_event_logs table. In this walk through, we are going to analyze emitted swap events from the SushiSwap USDC-WETH pool.</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+
+
+
+<p class="wp-block-paragraph">fact_event_logs テーブルを使用して、過去 7 日間の USDC-WETH SushiSwap プールの日別スワップ量とスワップ回数を可視化します。このウォークスルーでは、SushiSwap USDC-WETH プールから発行されたスワップ・イベントを分析します。</p>
+</div></div>
+
+
+
+<p class="wp-block-paragraph">課題の要点は、「<strong>過去7日間におけるSushiswapのUSDC-WETHプールでの日毎のスワップ量とスワップ回数を可視化する</strong>」ということであり、データの抽出には<em>ETHEREUM_CORE</em>内の<em>FACT_EVENT_LOGS</em>テーブルが使用できるようです。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">はじめに各単語の意味を理解しておきましょう。</p>
+
+
+
+<dl class="swell-block-dl is-style-border">
+<dt class="swell-block-dl__dt">Susiswapとは</dt>
+
+
+
+<dd class="swell-block-dl__dd">
+<p class="wp-block-paragraph">Susiswapは2020年にサービスを開始した暗号資産を取引できる分散型取引所（DEX）です。分散型取引所は管理者がいなくとも運営されているという特徴があり、コインチェックやGMOコインといった1つの企業が管理する取引所とは異なります。SusiswapはSUSHIという独自トークンを発行しています。</p>
+</dd>
+
+
+
+<dt class="swell-block-dl__dt">USDC-WETCプールとは</dt>
+
+
+
+<dd class="swell-block-dl__dd">
+<p class="wp-block-paragraph">USDCは米ドルを担保に発行された暗号資産であり、WETHはイーサリアムを他の暗号資産と交換することができるように発行された暗号資産です。USDC-WETCプールは、USDCとWETCが預け入れられている場所のようなものです。一般的に預金額が多いと流動性が高く、売り手と買い手が多く存在するため安定した取引ができると言われています。</p>
+</dd>
+
+
+
+<dt class="swell-block-dl__dt">スワップとは</dt>
+
+
+
+<dd class="swell-block-dl__dd">
+<p class="wp-block-paragraph">スワップはある暗号資産を他の暗号資産へ交換することです。今回のチュートリアルではUSDCとWETCの日毎の交換に注目します。</p>
+</dd>
+</dl>
+</div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<div class="wp-block-group is-stack is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">以下の手順で分析を進めます。</p>
+
+
+
+<ol start="1" class="is-style-index wp-block-list" style="font-size:1em">
+<li><a href="#one" data-type="internal" data-id="#one">SushiSwapのUSDC-WETHプールのスワップイベントを抽出する</a></li>
+
+
+
+<li><a href="#two" data-type="internal" data-id="#two">JSON形式のデータを処理する</a></li>
+
+
+
+<li><a href="#three" data-type="internal" data-id="#three">トークン詳細情報を収集する</a></li>
+
+
+
+<li><a href="#four" data-type="internal" data-id="#four">ベースのテーブルを作成する</a></li>
+
+
+
+<li><a href="#five" data-type="internal" data-id="#five">データを集約する</a></li>
+
+
+
+<li><a href="#six" data-type="internal" data-id="#six">可視化する</a></li>
+</ol>
+</div>
+</div>
+
+
+
+<h3 class="wp-block-heading" id="one">1. SushiSwapのUSDC-WETHプールのスワップイベントを抽出する</h3>
+
+
+
+<p class="wp-block-paragraph">はじめに、SushiSwapの取引データから対象データを抽出しましょう。<br>SushiSwapのUSDC-WETCプールのアドレスは<strong>0x397FF1542f962076d0BFE58eA045FfA2d347ACa0</strong>です。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+   *
+FROM
+   ETHEREUM_CORE.FACT_EVENT_LOGS
+WHERE
+   block_timestamp &gt;= CURRENT_DATE - 6
+   AND contract_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)  -- this is the USDC-WETH SushiSwap Pool Address
+   AND event_name IN (&#39;Swap&#39;)</code></pre></div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">ここでは3つの条件をもとにデータのフィルタリングを行ないます。</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong><em>block_timestamp</em></strong>：トランザクションの発生時刻であり、過去7日間のデータを指定します。</li>
+
+
+
+<li><em><strong>contract_address</strong></em>：取引時のアドレスであり、SushiSwapのUSDC-WETHプールのアドレスを指定します。</li>
+
+
+
+<li><strong><em>event_name</em>：</strong>トランザクションのイベントタイプであり、スワップを指定しています。</li>
+</ul>
+</div>
+
+
+
+<p class="wp-block-paragraph">出力結果を見ると、EVENT_INPUTSのカラムに以下のようなJSON形式のデータが格納されています。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism off-numbers lang-json" data-lang="JSON"><code>{
+&quot;amount0In&quot;:&quot;0&quot;,
+&quot;amount0Out&quot;:&quot;108427587&quot;,
+&quot;amount1In&quot;:&quot;82794933823612249&quot;,
+&quot;amount1Out&quot;:&quot;0&quot;,
+&quot;sender&quot;:&quot;0xdef1c0ded9bec7f1a1670819833240f027b25eff&quot;,
+&quot;to&quot;:&quot;0x31ce3808d5789c90b942b70a0599ad4992595cae&quot;
+}</code></pre></div>
+
+
+
+<h3 class="wp-block-heading" id="two">2. JSON形式のデータを処理する</h3>
+
+
+
+<p class="wp-block-paragraph">次に、EVENT_INPUTSカラム内のJSON形式のデータを処理する方法について解説します。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">JSON形式のデータは以下の式を使用して処理することができます。</p>
+
+
+
+<p class="wp-block-paragraph"><em>&lt;COLUMN_NAME>:&lt;FIELD_NAME>::&lt;FIELD_FORMAT> AS &lt;FIELD_NAME></em></p>
+</div>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+   block_number,
+   block_timestamp,
+   tx_hash,
+   event_index,
+   contract_address,
+   event_name,
+   event_inputs,
+   event_inputs :amount0In :: INTEGER AS amount0In,
+   event_inputs :amount0Out :: INTEGER AS amount0Out,
+   event_inputs :amount1In :: INTEGER AS amount1In,
+   event_inputs :amount1Out :: INTEGER AS amount1Out,
+   event_inputs :sender :: STRING AS sender,
+   event_inputs :to :: STRING AS to_address
+FROM
+   ETHEREUM_CORE.FACT_EVENT_LOGS
+WHERE
+   block_timestamp &gt;= CURRENT_DATE - 6
+   AND event_name = (&#39;Swap&#39;)
+   AND contract_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">amount0とamount1が取引量を表しています。<br>現段階ではamount0とamount1のどちらがUSDCとWETHに対応するのかは不明です。</p>
+
+
+
+<h3 class="wp-block-heading" id="three">3. トークン詳細情報を収集する</h3>
+
+
+
+<h4 class="wp-block-heading">amout0とamount1に対応するトークンを調べる</h4>
+
+
+
+<p class="wp-block-paragraph">amount0とamount1のどちらがUSDCとWETHに対応するかを調べたいと思います。　<br><em>DIM_DEX_LIQUIDITY_POOLS</em>テーブルで、流動性プールに関する詳細情報を調べることができます。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+   pool_name, pool_address, token0, token1
+FROM
+   ETHEREUM_CORE.DIM_DEX_LIQUIDITY_POOLS
+WHERE
+   pool_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)</code></pre></div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">出力結果</p>
+
+
+<div class="c-scrollHint"><span>スクロールできます <i class="icon-more_arrow"></i></span></div>
+<figure data-table-scrollable="both" class="wp-block-table is-style-simple has-small-font-size"><table style="--table-width:1200px;"><tbody><tr><td>POOL_NAME</td><td>POOL_ADDRESS</td><td>TOKEN0</td><td>TOKEN1</td></tr><tr><td>USDC-WETH SLP</td><td>0x397ff1542f962076d0bfe58ea045ffa2d347aca0</td><td>0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48</td><td>0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2</td></tr></tbody></table></figure>
+</div>
+
+
+
+<p class="wp-block-paragraph">各アドレスから<br>token0がUSDC（=0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48）、<br>token01がWETH（=0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2）であることがわかりました。</p>
+
+
+
+<h4 class="wp-block-heading">各トークンの小数点桁数を調べる</h4>
+
+
+
+<p class="wp-block-paragraph">次に、<em>DIM_CONTRACTS</em>テーブルで各トークンの小数点の桁数を調べたいと思います。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>-- SushiswapのUSDC-WETHプールのメタデータを取得する
+WITH pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM_CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)
+),
+-- 各トークンの小数点桁数を取得する
+SELECT
+	address, symbol, decimals
+FROM
+	ETHEREUM_CORE.DIM_CONTRACTS
+WHERE
+	address = (SELECT  LOWER(token1) FROM pools)
+  OR address = (SELECT LOWER(token0) FROM pools)</code></pre></div>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">出力結果</p>
+
+
+<div class="c-scrollHint"><span>スクロールできます <i class="icon-more_arrow"></i></span></div>
+<figure data-table-scrollable="both" class="wp-block-table is-style-simple has-small-font-size"><table style="--table-width:1200px;"><tbody><tr><td>ADDRESS</td><td>SYMBOL</td><td>DECIMALS</td></tr><tr><td>0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2</td><td>WETH</td><td>18</td></tr><tr><td>0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48</td><td>USDC</td><td>6</td></tr></tbody></table></figure>
+</div>
+
+
+
+<p class="wp-block-paragraph">以上からUSDCが18桁、WETHが6桁目に小数点が付くことがわかりました。</p>
+
+
+
+<h3 class="wp-block-heading" id="four">4. ベースのテーブルを作成する</h3>
+
+
+
+<p class="wp-block-paragraph">ここまでの分析で、JSONデータの処理、amount0・amount1とUSDC・WETHの対応関係の特定、各トークンの小数点の桁数について理解できたため、データを集計して分析結果を可視化しましょう。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">なお、小数点の桁数の指定は以下の式を使用します。</p>
+
+
+
+<p class="wp-block-paragraph"><em>&lt;AMOUNT_COLUMN> / POW(10,DECIMALS)</em></p>
+</div>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>-- SushiswapのUSDC-WETHプールのメタデータを取得する
+WITH pools AS (
+  SELECT
+  	pool_name, pool_address, token0, token1
+  FROM
+  	ETHEREUM_CORE.DIM_DEX_LIQUIDITY_POOLS
+  WHERE
+  	pool_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)
+),
+ -- USDC-WETHプールにおける各トークンの小数点桁数を取得する
+decimals AS (
+  SELECT
+  	address, symbol, decimals
+  FROM
+  	ETHEREUM_CORE.DIM_CONTRACTS
+  WHERE
+  	address = (SELECT  LOWER(token1) FROM pools)
+    OR address = (SELECT LOWER(token0) FROM pools)
+),
+-- 各トークンの小数点桁数を結合する
+pool_token_details AS (
+  SELECT
+  	pool_name, pool_address, token0, token1,
+    token0.symbol AS token0symbol,
+    token1.symbol AS token1symbol,
+    token0.decimals AS token0decimals,
+    token1.decimals AS token1decimals
+  FROM
+  	pools
+  LEFT JOIN decimals AS token0
+  ON token0.address = token0
+  LEFT JOIN decimals AS token1
+  ON token1.address = token1
+),
+-- 過去7日間のスワップに関するトランザクションデータを取得する
+swaps AS (
+  SELECT
+    block_number, block_timestamp, tx_hash, event_index, contract_address, event_name, event_inputs,
+    event_inputs :amount0In :: INTEGER AS amount0In,
+    event_inputs :amount0Out :: INTEGER AS amount0Out,
+    event_inputs :amount1In :: INTEGER AS amount1In,
+    event_inputs :amount1Out :: INTEGER AS amount1Out,
+    event_inputs :sender :: STRING AS sender,
+    event_inputs :to :: STRING AS to_address
+  FROM
+  	ETHEREUM_CORE.FACT_EVENT_LOGS
+  WHERE
+    block_timestamp &gt;= CURRENT_DATE - 6
+    AND event_name = (&#39;Swap&#39;)
+    AND contract_address = LOWER(&#39;0x397FF1542f962076d0BFE58eA045FfA2d347ACa0&#39;)
+),
+-- トランザクションデータにメタデータを結合する
+swaps_contract_details AS (
+  SELECT
+    block_number,
+    block_timestamp,
+    tx_hash,
+    event_index,
+    contract_address,
+    amount0In,
+    amount0Out,
+    amount1In,
+    amount1Out,
+    sender,
+    to_address,
+    pool_name,
+    pool_address,
+    token0,
+    token1,
+    token0symbol,
+    token1symbol,
+    token0decimals,
+    token1decimals
+  FROM
+    swaps
+    LEFT JOIN pool_token_details
+    ON contract_address = pool_address
+),
+-- 各トークンの小数点を指定した桁数に変換する
+final_details AS (
+  SELECT
+    pool_name,
+    pool_address,
+    block_number,
+    block_timestamp,
+    tx_hash,
+    amount0In / pow(10, token0decimals) AS amount0In_ADJ,
+    amount0Out / pow(10, token0decimals) AS amount0Out_ADJ,
+    amount1In / pow(10, token1decimals) AS amount1In_ADJ,
+    amount1Out / pow(10, token1decimals) AS amount1Out_ADJ,
+    token0symbol,
+    token1symbol
+  FROM
+  	swaps_contract_details
+)
+-- 以下でデータを集約する
+SELECT * FROM final_details;</code></pre></div>
+
+
+
+<h3 class="wp-block-heading" id="five">5. データを集約する</h3>
+
+
+
+<p class="wp-block-paragraph">ここまででデータを集約するためのベースとなるテーブルの作成ができました。</p>
+
+
+
+<p class="wp-block-paragraph">今回は、「<strong>USDC-WETHプールでスワップされた取引量とスワップ回数を日毎に集計すること</strong>」を目指しています。作成したテーブルを使用してデータを集約していきましょう。</p>
+
+
+
+<h4 class="wp-block-heading">取引量</h4>
+
+
+
+<p class="wp-block-paragraph">スワップによって増加したUSDC（USDC_IN）と減少したUSDC（USDC_OUT）を算出します。また、それぞれの合計を求めることで最終的にスワップされたUSDCの増減（TOTAL_USDC_VOL）を確認できます。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>sum(amount0In_ADJ) as USDC_IN
+sum(amount0Out_ADJ) as USDC_OUT
+sum(amount0In_ADJ) + sum(amount0Out_ADJ) as TOTAL_USDC_VOL</code></pre></div>
+
+
+
+<h4 class="wp-block-heading">取引回数</h4>
+
+
+
+<p class="wp-block-paragraph">取引回数を確認するには、トランザクションハッシュ（tx_hash）をカウントします。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>count(tx_hash) as swap_count</code></pre></div>
+
+
+
+<h4 class="wp-block-heading">日毎の集計</h4>
+
+
+
+<p class="wp-block-paragraph">データを日毎に集計するには、date_trunc() 関数でblock_timestampを1日単位に変更します。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>date_trunc(&#39;day&#39;, block_timestamp) as DATE</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">まとめると、以下のクエリを実行することでデータの集約が可能となります。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+   DATE_TRUNC(&#39;day&#39;, block_timestamp) AS DATE,
+   COUNT(tx_hash) AS swap_count,
+   SUM(amount0In_ADJ) + SUM(amount0Out_ADJ) AS usdc_vol
+FROM
+   final_details
+GROUP BY DATE
+ORDER BY DATE DESC</code></pre></div>
+
+
+
+<h3 class="wp-block-heading" id="six">6. 可視化する</h3>
+
+
+
+<p class="wp-block-paragraph">最後にグラフを作成します。</p>
+
+
+
+<p class="wp-block-paragraph">FlipsideCryptoでは抽出したデータから簡単にグラフ作成が可能です。<br>今回はX軸に日付、Y軸に取引量と取引回数を指定しています。以下がその結果です。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh5.googleusercontent.com/smJaPm1oWVTtAaZv6sQOuZ_SNkkhTLjemti5vqLlKWjjk7OHUZPojmnzq2TORt-p-WXlNsckYLGSGspCAYvG9p4JhHAyQ8YQQnIZGOYJ6Ul12kKLheoOEsnuUsS363IKs5wwuL50J6iU6fifktnssxx5SNlCXBvEDjlOM4knrX2Zu1sE2kUj-XxO0WZVWg" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">ここまでの分析の内容は以下のダッシュボードに記載してありますので、参考にしてみてください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -external -noimg" data-type="type3" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+										<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://app.flipsidecrypto.com/dashboard/usdc-volume-in-sushiswap-weth-usdc-pool-Eps7lR" target="_blank" rel="noopener noreferrer">Just a moment&#8230;</a>
+						<span class="p-blogCard__excerpt"></span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h2 class="wp-block-heading">まとめ</h2>
+
+
+
+<p class="wp-block-paragraph">今回はFlipsideCryptoの分析プラットフォームを使用しながら、<a href="https://teamflipside.notion.site/Ethereum-1-Ethereum_Core-Table-Walkthough-Swaps-290ad820a4724c2b97425da1b948ed51" data-type="URL" data-id="https://teamflipside.notion.site/Ethereum-1-Ethereum_Core-Table-Walkthough-Swaps-290ad820a4724c2b97425da1b948ed51">こちら</a>のチュートリアルの内容を解説しました。課題理解、クエリ作成、グラフ作成を実施することでオンチェーン分析の全体フローを掴んでいただくことができたのではないでしょうか。</p>
+
+
+
+<p class="wp-block-paragraph">FlipsideCryptoには懸賞金が獲得できるバウンティプロジェクトがあります。ぜひ自身のスキルアップや実力試しとして、チャレンジしてみてはいかがでしょうか。</p>
+
+
+
+<p class="wp-block-paragraph">本メディアでは継続的にFlipsideCryptoなどのオンチェーン分析ツールやweb3に関するデータ分析の情報を発信していきたいと思います。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/flipsidecrypto-tutorial/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">561</post-id>	</item>
+		<item>
+		<title>web3時代のGoogleになる?おすすめブロックエクスプローラー5選</title>
+		<link>http://fungibleanalyst.com/block-explorer/</link>
+					<comments>http://fungibleanalyst.com/block-explorer/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Thu, 29 Sep 2022 23:00:00 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[データ分析]]></category>
+		<category><![CDATA[ブロックエクスプローラー]]></category>
+		<category><![CDATA[ブロックチェーン]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=498</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-22.35.00.png?fit=1024%2C574" class="webfeedsFeaturedVisual" /></p>本記事ではweb3時代の検索エンジンと呼ばれるブロックエクスプローラーについて解説し、おすすめのプラットフォームを5つ紹介します。是非ブロックエクスプローラー選びの参考にしてみてください！ はじめに web3時代において [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-22.35.00.png?fit=1024%2C574" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">本記事ではweb3時代の検索エンジンと呼ばれるブロックエクスプローラーについて解説し、おすすめのプラットフォームを5つ紹介します。是非ブロックエクスプローラー選びの参考にしてみてください！</p>
+
+
+
+<h1 class="wp-block-heading">はじめに</h1>
+
+
+
+<p class="wp-block-paragraph">web3時代において、全ての取引履歴はブロックチェーン上に記録され、改ざんや消去のリスクが限りなくゼロであるといえます。そのため全てのトランザクションを一般に公開することが可能となり、誰もが自由に検索・閲覧ができるようになっています。</p>
+
+
+
+<p class="wp-block-paragraph">しかし、ブロックチェーン上に記録されるトランザクションは時間の経過とともに日々増加しており、大量のデータの中から目的の情報を取得することは簡単ではありません。そこで活躍するのがブロックエクスプローラーであり、独自のアルゴリズムによって大量のトランザクションからアドレスやキーワードをもとに目的のトランザクションを探索することができます。</p>
+
+
+
+<p class="wp-block-paragraph">今回はそんなブロックエクスプローラーについて紹介していこうと思います。</p>
+
+
+
+<h1 class="wp-block-heading">ブロックエクスプローラーはweb3時代のGoogle?</h1>
+
+
+
+<p class="wp-block-paragraph">ブロックエクスプローラーは、ブロックチェーン上に記録された情報を検索できるオンラインツールです。具体的には、ブロック、トランザクション、アドレスなどに関するデータを過去から現在までの全ての期間から検索できます。</p>
+
+
+
+<p class="wp-block-paragraph">このようにブロックチェーン上のあらゆる情報の検索ができることから「web3時代におけるGoogle（検索エンジン）」とも呼ばれています。検索エンジンがウェブサイトをインデックス化するのと同様に、ブロックエクスプローラーはブロックチェーン上のトランザクションをインデックス化しているでしょう。ユーザーが必要としている情報を見つけるためのツールとして使用されます。</p>
+
+
+
+<h1 class="wp-block-heading">ブロックエクスプローラーによって検索範囲が異なる</h1>
+
+
+
+<p class="wp-block-paragraph">ブロックエクスプローラーはブロックチェーン上のあらゆるデータを検索できると述べましたが、もう少し具体的に解説しましょう。ブロックチェーンに記録される情報は参加者の取引履歴です。取引履歴とは送信者と受信者の間でどのような取引を行ったかを一つのトランザクションとして記録したものであり、取引の目的に応じてその内容は様々です。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<div class="wp-block-group is-stack is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">一般的なトランザクションには以下の項目が含まれます。</p>
+
+
+
+<ul class="wp-block-list"><li>タイムスタンプ</li><li>受信側アドレス</li><li>送信側アドレス</li><li>手数料（ガス代）</li><li>取引額</li></ul>
+</div>
+
+
+
+<p class="wp-block-paragraph">その他、メッセージなどのテキスト情報もトランザクションに含めることもできます。実際にテキスト検索のできるブロックエクスプローラーも存在します。</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">現在、数多くのブロックエクスプローラーが存在しており、取り扱うことのできるパブリックチェーンの種類や検索可能な項目によってプラットフォームの仕様は異なります。各プラットフォームの特徴を理解し、目的にあったブロックエクスプローラー選びが必要となります。</p>
+
+
+
+<h1 class="wp-block-heading">ブロックエクスプローラーおすすめ5選</h1>
+
+
+
+<p class="wp-block-paragraph">以下では5つのおすすめのブロックエクスプローラーの特徴についてまとめていきます。</p>
+
+
+
+<h3 class="wp-block-heading">Blockchain.com </h3>
+
+
+
+<figure class="wp-block-image size-large is-style-border"><img decoding="async" width="1024" height="623" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.11.06-1024x623.png?resize=1024%2C623&#038;ssl=1" alt="" class="wp-image-503" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.11.06.png?resize=1024%2C623 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.11.06.png?resize=300%2C183 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.11.06.png?resize=768%2C467 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.11.06.png?w=1410 1410w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://www.blockchain.com/" target="_blank" rel="noreferrer noopener">https://www.blockchain.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Blockchain.comは2011年に世界で初めてローンチされたブロックエクスプローラです。</p>
+
+
+
+<p class="wp-block-paragraph">シンプルなインターフェース上で、ユーザーはトランザクションIDやアドレスなどで検索し取引内容を確認することができます。その他、ウォレット作成や暗号資産取引などもサポートしています。</p>
+
+
+
+<p class="wp-block-paragraph">Blockchain.comはこれまでに3,700万人以上のユーザーが利用しており、8,400万のウォレット作成と1兆ドル以上の取引が行われた最も人気のあるサービスです。2022年3月時点での企業価値は140億ドルと評価されています。</p>
+
+
+
+<p class="wp-block-paragraph">サポートしているブロックチェーンは以下です。<br><strong>Bitcoin, Bitcoin Cash,&nbsp; Ethereum</strong></p>
+
+
+
+<h3 class="wp-block-heading">Blockchair</h3>
+
+
+
+<figure class="wp-block-image size-large is-style-border"><img decoding="async" width="1024" height="470" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.15.57-1024x470.png?resize=1024%2C470&#038;ssl=1" alt="" class="wp-image-505" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.15.57.png?resize=1024%2C470 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.15.57.png?resize=300%2C138 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.15.57.png?resize=768%2C352 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.15.57.png?w=1410 1410w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://blockchair.com/" target="_blank" rel="noreferrer noopener">https://blockchair.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Blockchairは17のブロックチェーンに対応しており、近年で人気が急上昇中のブロックエクスプローラです。</p>
+
+
+
+<p class="wp-block-paragraph">トランザクションIDやアドレスによる検索に加えて単語検索が可能です。取引時にトランザクション内に埋め込んだ単語や文章を簡単に探索できる点も人気の理由となっています。</p>
+
+
+
+<p class="wp-block-paragraph">Blockchairは「Search the blockchain world for anything」（ブロックチェーンの世界の全てを検索する）というキャッチフレーズの元、Blockchain.comと比べてもより多くの情報にアクセスすることができます。</p>
+
+
+
+<p class="wp-block-paragraph">サポートしているブロックチェーンは以下です。日本語にも対応しています。<br><strong>Bitcoin, Bitcoin Cash, Ethereum, Litecoin, Bitcoin SV, Dogecoin, Dash, Ripple, Groestlcoin, Stellar, Monero, Cardano, Zcash, Mixin, Tezos, EOS, eCash</strong><br></p>
+
+
+
+<h3 class="wp-block-heading">Tokenview</h3>
+
+
+
+<figure class="wp-block-image size-large is-style-border"><img decoding="async" width="1024" height="542" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.17.20-1024x542.png?resize=1024%2C542&#038;ssl=1" alt="" class="wp-image-506" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.17.20.png?resize=1024%2C542 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.17.20.png?resize=300%2C159 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.17.20.png?resize=768%2C406 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.17.20.png?w=1410 1410w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://tokenview.io/" target="_blank" rel="noreferrer noopener">https://tokenview.io/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Tokenviewは120以上のブロックチェーンに対応しており、アドレスやトランザクションIDをもとにあらゆる情報にアクセスすることができます。他のブロックエクスプローラーで取り扱いのないブロックチェーンも、Tokenviewであれば見つけられるかもしれません。</p>
+
+
+
+<p class="wp-block-paragraph">Tokenviewは中国で立ち上がったサービスであり、他のブロックエクスプローラーと比べると注目度は小さいですが、対応しているブロックチェーンのカバレッジの広さが強みのマルチチェーンエクスプローラーです。</p>
+
+
+
+<p class="wp-block-paragraph">主要なブロックチェーンのほぼ全てに対応しています。</p>
+
+
+
+<h3 class="wp-block-heading">CoinMarketCap</h3>
+
+
+
+<figure class="wp-block-image size-large is-style-border"><img decoding="async" width="1024" height="371" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.18.40-1024x371.png?resize=1024%2C371&#038;ssl=1" alt="" class="wp-image-507" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.18.40.png?resize=1024%2C371 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.18.40.png?resize=300%2C109 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.18.40.png?resize=768%2C278 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.18.40.png?w=1410 1410w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://blockchain.coinmarketcap.com/" target="_blank" rel="noreferrer noopener">https://blockchain.coinmarketcap.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">CoinMarketCapはランキンキング形式で各ブロックチェーン取引の詳細を表示するブロックエクスプローラーです。各取引所ごとの取扱額やトランザクション数のランキングなどを確認することができます。取引詳細だけではなくマーケット全体の動向をウォッチできる点が特徴です。</p>
+
+
+
+<p class="wp-block-paragraph">CoinMarketCapでは、注目度の高い取引所や人気のある暗号資産が何かをユーザーは見つけやすいため、ブロックチェーン取引が初心者にとっては有用なツールとなります。</p>
+
+
+
+<p class="wp-block-paragraph">サポートしているブロックチェーンは以下です。<br><strong>Bitcoin, Ethereum, Litecoin, Binance Coin</strong></p>
+
+
+
+<h3 class="wp-block-heading">Blockcypher</h3>
+
+
+
+<figure class="wp-block-image size-large is-style-border"><img decoding="async" width="1024" height="320" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.19.31-1024x320.png?resize=1024%2C320&#038;ssl=1" alt="" class="wp-image-508" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.19.31.png?resize=1024%2C320 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.19.31.png?resize=300%2C94 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.19.31.png?resize=768%2C240 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-28-23.19.31.png?w=1410 1410w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://live.blockcypher.com/" target="_blank" rel="noreferrer noopener">https://live.blockcypher.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Blockcypherはブロックエクスプローラーとトランザクションを作成するためのAPIを提供しています。ブロックエクスプローラーではシンプルなインターフェースで簡単にトランザクションの探索が可能です。また、提供されるAPIによってユーザーのアプリケーション開発を簡単にし、さまざまなツールの連携が可能となります。</p>
+
+
+
+<p class="wp-block-paragraph">サポートしているブロックチェーンは以下です。<br><strong>Bitcoin, Ethereum, Litecoin, Dogecoin, Dash, Grin</strong></p>
+
+
+
+<h1 class="wp-block-heading">【番外編】パブリックチェーン別ブロックエクスプローラー</h1>
+
+
+
+<p class="wp-block-paragraph">ここまではマルチチェーンエクスプローラーを紹介してきましたが、1つのパブリックチェーンのみを扱うシングルチェーンエクスプローラーについても紹介しておきます。1つのブロックエクスプローラーが1種類のブロックチェーンを扱っているため、探索時間が高速化されていたりトランザクションの詳細情報が入手できる点がポイントです。</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th class="has-text-align-center" data-align="center">パブリックチェーン</th><th class="has-text-align-center" data-align="center">ブロックエクスプローラー</th></tr></thead><tbody><tr><td class="has-text-align-center" data-align="center">Ethereum</td><td class="has-text-align-center" data-align="center"><a href="https://etherscan.io/" data-type="URL" data-id="https://etherscan.io/" target="_blank" rel="noreferrer noopener">Etherscan</a></td></tr><tr><td class="has-text-align-center" data-align="center">Bitcoin</td><td class="has-text-align-center" data-align="center"><a href="https://www.bitcoin.com/" target="_blank" rel="noreferrer noopener">Bitcoin.com</a></td></tr><tr><td class="has-text-align-center" data-align="center">Solana</td><td class="has-text-align-center" data-align="center"><a href="https://explorer.solana.com/" target="_blank" rel="noreferrer noopener">Solana Block Explorer</a></td></tr><tr><td class="has-text-align-center" data-align="center">Cardano</td><td class="has-text-align-center" data-align="center"><a href="https://explorer.cardano.org/" data-type="URL" data-id="https://explorer.cardano.org/" target="_blank" rel="noreferrer noopener">Cardano Block Explorer</a></td></tr></tbody></table></figure>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">オンチェーン分析プラットフォームについては以下の記事でまとめています。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-17-11.47.19.png?fit=300%2C169&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/analysis-platform/">ブロックチェーンデータ分析プラットフォーム5選</a>
+						<span class="p-blogCard__excerpt">ブロックチェーン上のトランザクションデータは誰もが取得可能であり、膨大なトランザクションデータの活用方法は様々です。今回はブロックチェーンデータ分析に注目し&#8230;</span>					</div>
+				</div>
+			</div>
+		</div></div>
+
+
+
+<h1 class="wp-block-heading">おわりに</h1>
+
+
+
+<p class="wp-block-paragraph">今回は主要なブロックエクスプローラーをピックアップして紹介しました。</p>
+
+
+
+<p class="wp-block-paragraph">ここで紹介したものは全体の一部であり、ブロックチェーンの探索を行うことのできるツールやサービスは数多くあります。ぜひお気に入りのブロックエクスプローラーを見つけてみてください。</p>
+
+
+
+<p class="wp-block-paragraph">このメディアではweb3×データサイエンスについて現役データサイエンティストが情報を発信しています。参考にしていただけた際はSNSなどで拡散よろしくお願いします。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/block-explorer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">498</post-id>	</item>
+		<item>
+		<title>【徹底比較】オンチェーン分析ツールは何がベスト！？分析方法を徹底比較！</title>
+		<link>http://fungibleanalyst.com/best-on-chain-analysis/</link>
+					<comments>http://fungibleanalyst.com/best-on-chain-analysis/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Wed, 14 Sep 2022 22:30:00 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[Dune]]></category>
+		<category><![CDATA[Flipside]]></category>
+		<category><![CDATA[Footprint]]></category>
+		<category><![CDATA[Web3]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=469</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-14-18.14.39.png?fit=1024%2C572" class="webfeedsFeaturedVisual" /></p>本記事では、3つのオンチェーン分析ツール「Dune」・「Flipside Crypto」・「Footprint Analytics」を使用し、どのプラットフォームを使うのがベストなのかを、実際に分析を行いながら比較検証し [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-14-18.14.39.png?fit=1024%2C572" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">本記事では、3つのオンチェーン分析ツール「Dune」・「Flipside Crypto」・「Footprint Analytics」を使用し、どのプラットフォームを使うのがベストなのかを、実際に分析を行いながら比較検証していこうと思います。</p>
+
+
+
+<h2 class="wp-block-heading">はじめに</h2>
+
+
+
+<p class="wp-block-paragraph">web3時代では、どのような取引も暗号化された状態で安全にブロックチェーン上に管理されてます。管理されているデータはオンチェーンデータとして誰もが簡単にアクセスすることができ、これらの取引データを扱う際は、オンチェーン分析ツールを利用することで分析や可視化が簡単にできます。また、ブロックチェーン上に記録されたデータは改ざんや削除が不可能であるため、誰がいつどこでデータ分析をしても得られる結果は同じになることが保証されています。</p>
+
+
+
+<p class="wp-block-paragraph">現在のところ多数のオンチェーン分析ツールが存在しており、暗号資産取引の意思決定や市場のトレンド分析などに使用されています。では、<strong>多数のオンチェーン分析ツールの中で何を使用するのがベストでしょうか？</strong>それぞれの分析ツールでデータの集計や可視化の結果は同じになるのでしょうか？</p>
+
+
+
+<p class="wp-block-paragraph">今回は3つのオンチェーン分析ツール「Dune」・「Flipside Crypto」・「Footprint Analytics」を使用し、データ分析の結果が等しくなるのかを検証しながら、どの分析ツールがおすすめかを考えたいと思います。</p>
+
+
+
+<h4 class="wp-block-heading">検証結果</h4>
+
+
+
+<p class="wp-block-paragraph">結論からお伝えすると、<strong><span class="swl-marker mark_yellow">オンチェーン分析ツールのベストな選択肢はFlipside Cryptoです。</span></strong></p>
+
+
+
+<p class="wp-block-paragraph">3つのオンチェーン分析ツールを比較するために、「Uniswap v3においてEtereumの取引を行なったアクティブアドレス数が2022年以降どのように推移しているか」のテーマに沿ってデータの抽出・加工を行いました。<br>検証の結果、データ取得にかかる時間とアクセス可能なデータ期間の観点で<strong>Flipside Crypto</strong>をおすすめしたいと思います。<br></p>
+
+
+
+<p class="wp-block-paragraph">あくまで現時点での結果であるため、今後のアップデートなどで結論が変わる可能性は十分にあります。<br>また、今回の検証は1つのテーマに沿って分析を行なったものであるため、あくまで参考程度に捉えておいてください。</p>
+
+
+
+<figure class="wp-block-table is-all-centered"><table><thead style="--thead-color--bg:var(--color_main);--thead-color--txt:var(--swl-text_color--white)"><tr><th>分析ツール</th><th>データ取得にかかる時間</th><th>アクセス可能なデータ期間</th></tr></thead><tbody><tr><td>Dune</td><td>約20分</td><td>全期間</td></tr><tr><td>Flipside Crypto</td><td>約10秒</td><td>全期間</td></tr><tr><td>Footprint Analytics</td><td>約30秒</td><td>直近3ヶ月</td></tr></tbody></table><figcaption>今回の検証結果</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">オンチェーン分析ツール</h2>
+
+
+
+<h3 class="wp-block-heading">Dune</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Duneはブロックチェーン探索のための強力な分析ツールであり、膨大なトランザクションから必要なデータの探索や可視化が可能です。</strong></p>
+
+
+
+<p class="wp-block-paragraph">ユーザーはSQLクエリを使用して独自のデータベースにアクセスしデータの抽出を行います。作成したテーブルは簡単にチャートに変換することができ、テキストや画像と共にダッシュボード上に保存しコミュニティー内へ共有ができます。</p>
+
+
+
+<p class="wp-block-paragraph">Duneの使用方法については以下の記事で詳しく紹介しています！</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/名称未設定2のコピー.png?fit=300%2C157" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="http://fungibleanalyst.com/howtouse-duneanalytics/">Web3の分析はどうやる？Dune AnalyticsならSQLだけでスグに分析できる</a>
+						<span class="p-blogCard__excerpt">暗号資産、NFT、DeFiなどのWeb3時代における各サービスはブロックチェーン技術の上に成り立っています。Web2時代では取引データを企業が中央集権的に収集していましたが&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h4 class="wp-block-heading">データ抽出</h4>
+
+
+
+<p class="wp-block-paragraph">Duneではデータの抽出はSQLクエリを使用します。<br>各ブロックチェーンの生データにアクセスするにはtransactionsテーブルを使用します。<br>Ethereumの場合は<em>ethereum.transactions</em>となります。(<a rel="noreferrer noopener" href="https://dune.com/docs/tables/" target="_blank">公式ドキュメント</a>)</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT
+    date_trunc(&#39;day&#39;, block_time) as day,
+    COUNT(DISTINCT &quot;from&quot;) as active_addresses, 
+    COUNT(&quot;from&quot;) as transactions
+FROM
+    ethereum.transactions
+WHERE 1=1
+    AND block_time &gt;= &#39;2022-01-01&#39;
+    AND block_time &lt; CURRENT_DATE
+    AND success = &#39;true&#39;
+GROUP BY  1 
+;</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">2022年以降に取引が成功したトランザクションに対して、ユニークなアクティブアドレス（送信元）とトランザクション数を日毎に抽出しています。</p>
+
+
+
+<p class="wp-block-paragraph">クエリ実行結果は以下です。<strong>実行時間は約22分</strong>かかりました。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/BaEnDoPkP5CciV-LhPl5B8mwy8U8PITnA8jJQbCNzrZU2gss4ikEwkKw7W9-TImF06hWQoy3RWxGsajt5NnbCilJk4uAbjc9Tg0w6YxXfEotmkq_i7jZFNqUWmlqQUd7wkOyMH3ioE-oJPHVtaLkuIux1zPa7mdgIhHghYEPdxoELQWS1431mVqU1g" alt=""/></figure>
+
+
+
+<h4 class="wp-block-heading">グラフ作成</h4>
+
+
+
+<p class="wp-block-paragraph">Duneでは各軸に対応する列を指定するだけでグラフが作成できます。<br>今回はエリアチャートを用いてアクティブアドレスの推移を可視化しています。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh3.googleusercontent.com/1QSnoxZC7DjAAof3Qh0cOmT8WqP9fhek064MAug6EXSTr7OulYtiw2h0ex_HHnj42NtshfXLdoMIiyk_1Pw4K4nfK771j2FSoqJpVQuqr3uQ1LkIIc5n6uO3W2LCtbiPdtfFEqvgTEzdtGy7x3ehhUY7Di60pPdswhPnmGLMOL_-7F-GMOhswFM9bw" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">上記の内容はDuneのプラットフォーム上で確認してみてください。<br>→<a rel="noreferrer noopener" href="https://dune.com/queries/1243079" target="_blank">https://dune.com/queries/1243079</a></p>
+
+
+
+<h3 class="wp-block-heading">Flipside Crypto</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Flipside Cryptoはオンチェーン分析ツールが利用できる事に加えて、データ分析によって暗号資産を獲得できるバウンティプログラムに参加できるプラットフォームです。</strong></p>
+
+
+
+<p class="wp-block-paragraph">Duneのプラットフォームと同様に、ユーザーはSQLクエリを使用したテーブル作成とチャートやダッシュボードの作成が可能です。また、各暗号プロジェクトの課題に対して解答をダッシュボードに作成することで、その評価に応じたバウンティが獲得できます。</p>
+
+
+
+<p class="wp-block-paragraph">詳細については以下の記事で紹介していますので併せてご覧ください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/icatch.png?fit=300%2C149&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/howtouse-flipsidecrypto/">ブロックチェーン分析で稼ぐ？Flipside Cryptoで暗号資産を獲得しよう</a>
+						<span class="p-blogCard__excerpt">この記事ではブロックチェーンデータの分析プラットフォームの1つであるFlipside Cryptoの概要と使い方について紹介します。その他の分析プラットフォームについては以&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h4 class="wp-block-heading">データ抽出</h4>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoではデータの抽出はSQLクエリを使用します。<br>各ブロックチェーンプロジェクトごとにテーブルのスキーマが設計されています。Ethereumのトランザクションデータにアクセスするには<em>ethereum.core</em>テーブルを使用します。(<a href="https://docs.flipsidecrypto.com/our-data/tables/ethereum-core-tables" target="_blank" rel="noreferrer noopener">公式ドキュメント</a>)</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-sql" data-lang="SQL"><code>SELECT 
+  BLOCK_TIMESTAMP::date as dates, 
+  COUNT(DISTINCT FROM_ADDRESS) as active_addresses, 
+  COUNT(FROM_ADDRESS) as transactions
+FROM ethereum.core.fact_transactions
+WHERE  1=1
+  AND BLOCK_TIMESTAMP &gt;= &#39;2022-01-01&#39;
+  AND BLOCK_TIMESTAMP &lt; CURRENT_DATE
+  AND STATUS = &#39;SUCCESS&#39;
+GROUP BY  dates
+;</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">日毎のEthereumのアクティブアドレス数とトランザクション数を抽出しています。<br>Duneの時に使用したクエリと大きな違いはないことがわかります。</p>
+
+
+
+<p class="wp-block-paragraph">クエリの<strong>実行時間は約10秒</strong>でした。<br>Duneが約20分かかっているので、Flipside Cryptoのクエリ実行時間は短いことがわかります。現時点で理由までは調査できていませんが、Flipside Crypoのデータベースの設計の仕方などに工夫があるのかもしれません。</p>
+
+
+
+<h4 class="wp-block-heading">グラフ作成</h4>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoでも各軸に対応する列を指定するだけでグラフが作成できます。<br>Duneで作成したグラフと見比べると、全く同じグラフが作成できています。</p>
+
+
+
+<figure class="wp-block-image is-style-border"><img decoding="async" src="https://lh5.googleusercontent.com/2TKKRGWwdD2M4Fxnvuh3Po1cYsKcn5aOIdTvu8BWxNSAtZT82yt68IhVblJWIz6Unftq-elLgwvaXBE-8x8rmDM-CddL4T1u15fmtmPYxt2l6rOqcT2YIe9M7rcKqn8ycPvUDSyAiHZrYkmH9jkxoA1DjWdIogVnJsV3ZczNufW01CsY4UzvjA36zg" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">上記の内容はFlipside Cryptoのプラットフォーム上で確認ができます。<a rel="noreferrer noopener" href="https://app.flipsidecrypto.com/velocity/queries/1e307e20-4ece-45ff-bf4d-ce28c122b9bc" target="_blank">https://app.flipsidecrypto.com/velocity/queries/1e307e20-4ece-45ff-bf4d-ce28c122b9bc</a></p>
+
+
+
+<h3 class="wp-block-heading">Footprint Analytics</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Footprint AnalyticsはSQLを使用せずにドラッグ＆ドロップの簡単な操作でデータの抽出や加工ができるオンチェーン分析プラットフォームです。</strong></p>
+
+
+
+<p class="wp-block-paragraph">主な機能はチャートとダッシュボードであり、オンチェーンデータをチャート機能で可視化し、分析結果をダッシュボードにまとめることで、コミュニティ内で共有することができます。</p>
+
+
+
+<p class="wp-block-paragraph">詳細については以下の記事で紹介していますので併せてご覧ください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-11.44.04.png?fit=300%2C170&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/howtouse-footprint/">プログラミングを使わないデータ分析<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2049.png" alt="⁉" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎ Footprint Analyticsを始めよう</a>
+						<span class="p-blogCard__excerpt">オンチェーン分析プラットフォームFootprint Analyticsの使い方について解説したいと思います。 本記事を読むことで、Footprint Analyticsのプラットフォーム上でデータ&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<h4 class="wp-block-heading">データ抽出</h4>
+
+
+
+<p class="wp-block-paragraph">Footprint Analyticsではデータの抽出や加工はクリック操作で行います。<br>（指定した条件をもとに自動的にSQLクエリに変換してくれる機能もあります。）</p>
+
+
+
+<p class="wp-block-paragraph">各ブロックチェーンの生のトランザクションデータにアクセスするには末尾が_transactionsであるテーブルを使用します。Ethereumの場合は<em>ethereum_transactions</em>となります。(<a href="https://www.footprint.network/@Footprint/Table-Info-Dashboard?table_name=ethereum_transactions">公式ドキュメント</a>)</p>
+
+
+
+<figure class="wp-block-image is-style-border"><img decoding="async" src="https://lh6.googleusercontent.com/79EmGMK_SmhQZOd3Cl-fxnQP5sIX-mcDUv2FfmHg2YN-UIVZ4-NR-K-DEfAWaij0r2ppe1UkuR_Yc1TXG1686udAewTrbdBKxlHvcDLBniielcSqs933sMepYaIkZAqJTAyj_hA6XErW05Scr-Eju8zUolqWlX2B5fY1Qdb6aYbHIF7JYAVZjVjyEA" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">Filterではフィルタリングの条件を指定します。<br>今回は、2022年1月1日以降であることと取引が成功したトランザクションという条件を指定しています。</p>
+
+
+
+<p class="wp-block-paragraph">Summarizeではデータの加工や集約を行います。<br>今回は、ユニークなアクティブアドレス数（送信元）を日毎に抽出しています。</p>
+
+
+
+<h4 class="wp-block-heading">グラフ作成</h4>
+
+
+
+<p class="wp-block-paragraph">Visualizeをクリックするとデータの抽出が始まります。<strong>実行時間は約30秒</strong>でした。</p>
+
+
+
+<p class="wp-block-paragraph">チャートを見ると2022年6月以前が見切れています。<br>これは<em>ethereum_transactions</em>の<strong>テーブルを保有している期間が直近90日</strong>であるからです。</p>
+
+
+
+<figure class="wp-block-image is-style-border"><img decoding="async" src="https://lh6.googleusercontent.com/woo6Wq_Y6eUrBbL1vfdlyRqMYmM3SNKKTnmLzrPggK767FXxc5u-LGYGL_eUeoO4vRfPssZ_pvDUPSdv_7oXUbGvU4335ItWVmkDV1gJ8NvXRI58FRo8PuGUG3VVd4Ie4lMJev0xdTJPEda6rRI9fO7PvjwFukeWHJX6cfE73aC6KS0ii6xdXZSbwA" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">DuneやFlipsede Cryptoと比べると、Footprint AnalyticsはSQLクエリを使用せずに簡単にデータの抽出ができるものの、全期間のデータが取得ができないことがわかりました。</p>
+
+
+
+<p class="wp-block-paragraph">上記の内容はFootprint Analyticsのプラットフォーム上で確認できます。<br><a href="https://www.footprint.network/chart/Ethereum-%7C-Daily-Active-Address-fp-29500">https://www.footprint.network/chart/Ethereum-%7C-Daily-Active-Address-fp-29500</a></p>
+
+
+
+<h1 class="wp-block-heading">まとめ</h1>
+
+
+
+<p class="wp-block-paragraph">今回は3つのオンチェーン分析ツールを使用しながら、それぞれの分析方法の比較検証を行いました。<br>どのプラットフォームでも同じ結果が得られるものの、プラットフォームごとに仕様が異なることがわかりました。</p>
+
+
+
+<p class="wp-block-paragraph">今回の検証ではデータ取得にかかる時間とアクセス可能なデータ期間の2つの観点で評価しましたが、その他の観点でDuneやFootprint Analyticsが優れている点もあります。</p>
+
+
+
+<p class="wp-block-paragraph">Duneは既存のユーザー数が最大規模で、参考になるダッシュボードが数多くあるため情報収集には最適です。<br>Footprintはクエリを使用すぜにクイックな分析が可能なため、初手として直感的にデータを理解するには最適です。</p>
+
+
+
+<figure class="wp-block-table is-all-centered"><table><thead style="--thead-color--bg:var(--color_main);--thead-color--txt:var(--swl-text_color--white)"><tr><th>分析ツール</th><th>データ抽出時間</th><th>データ保存期間</th><th>ダッシュボード</th><th>操作性</th></tr></thead><tbody><tr><td>Dune</td><td>△</td><td>◎</td><td>◎</td><td>◯</td></tr><tr><td>Flipside Crypto</td><td>◎</td><td>◎</td><td>◯</td><td>◯</td></tr><tr><td>Footprint Analytics</td><td>◯</td><td>△</td><td>◯</td><td>◎</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">オンチェーン分析ツールは目的に応じてベストなプラットフォームを選択することが重要ですね。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/best-on-chain-analysis/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">469</post-id>	</item>
+		<item>
+		<title>プログラミングを使わないデータ分析&#x2049;︎ Footprint Analyticsを始めよう</title>
+		<link>http://fungibleanalyst.com/howtouse-footprint/</link>
+					<comments>http://fungibleanalyst.com/howtouse-footprint/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Sat, 03 Sep 2022 03:00:00 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<category><![CDATA[データサイエンス]]></category>
+		<category><![CDATA[データ分析]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=448</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-11.44.04.png?fit=1024%2C581" class="webfeedsFeaturedVisual" /></p>オンチェーン分析プラットフォームFootprint Analyticsの使い方について解説したいと思います。 本記事を読むことで、Footprint Analyticsのプラットフォーム上でデータの取得・加工・グラフ作成 [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-11.44.04.png?fit=1024%2C581" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">オンチェーン分析プラットフォーム<strong>Footprint Analytics</strong>の使い方について解説したいと思います。</p>
+
+
+
+<p class="wp-block-paragraph">本記事を読むことで、Footprint Analyticsのプラットフォーム上でデータの取得・加工・グラフ作成・ダッシュボード作成の一連の分析フローの方法について知ることができます。Footprint Analyticsは簡単な操作で分析ができるため、オンチェーン分析が初心者の方に特におすすめです。<br></p>
+
+
+
+<h2 class="wp-block-heading">Footprint Analyicsとは</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.footprint.network/" target="_blank" rel="noreferrer noopener">Footprint Analyics</a>は、ブロックチェーン上のあらゆるトランザクションデータを可視化するための、オンチェーン分析プラットフォームです。ユーザーはドラッグ＆ドロップの簡単な操作で分析ができるため、データサイエンティストやアナリストに限らず誰もが直感的にオンチェーン分析が始められます。</p>
+
+
+
+<p class="wp-block-paragraph">Footprint Analyicsは2021年にシンガポールで設立されたスタートアップ企業であり、2022年のシードラウンドで合計415万ドルの資金調達に成功しています。順調な資金調達によって利用可能なブロックチェーンネットワークやプロトコルが拡大されており、今後も成長が期待されている注目の分析プラットフォームです。</p>
+
+
+
+<p class="wp-block-paragraph">主なサービスは<strong>チャート</strong>と<strong>ダッシュボード</strong>です。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>チャート</strong>では、複数のグラフの中からワンクリックでチャートを作成できます。SQLなどのプログラミング言語を使用せずにオンチェーンデータの取得・集約が可能です。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>ダッシュボード</strong>では、複数のチャートやデータの集計結果を1つのダッシュボードにまとめることができます。カテゴリごとに分析結果をまとめて情報を整理することで、データの理解や新たな洞察が得られるかもしれません。また、他のユーザーが作成したダッシュボードの確認や、自身のダッシュボードをシェアすることもできます。</p>
+
+
+
+<h4 class="wp-block-heading">ユーザー登録</h4>
+
+
+
+<p class="wp-block-paragraph"><span class="swl-marker mark_yellow">Footprint Analyticsのプラットフォームは無料で利用できます。</span></p>
+
+
+
+<p class="wp-block-paragraph">アカウントを作成していない方はユーザー登録から始めましょう。</p>
+
+
+
+<p class="wp-block-paragraph">トップページの「Sign in」をクリックし、メールアドレスと任意のパスワードで登録してください。<br>次回からは登録した情報をもとにログインできます。</p>
+
+
+
+<figure class="wp-block-image size-large is-resized is-style-border"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-9.15.59-1024x795.png?resize=512%2C398&#038;ssl=1" alt="" class="wp-image-451" width="512" height="398" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-9.15.59.png?resize=1024%2C795 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-9.15.59.png?resize=300%2C233 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-9.15.59.png?resize=768%2C596 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/09/スクリーンショット-2022-09-03-9.15.59.png?w=1464 1464w" sizes="(max-width: 512px) 100vw, 512px" data-recalc-dims="1" /><figcaption><a href="https://www.footprint.network/" data-type="URL" data-id="https://www.footprint.network/">https://www.footprint.network/</a></figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">ダッシュボードを探索しよう</h2>
+
+
+
+<p class="wp-block-paragraph">Footprint Analyticsのプラットフォームでは、他のユーザーが作成したダッシュボードにアクセスすることができます。分析を始める前に既に似たような分析をしているダッシュボードがないか確認するといいでしょう。</p>
+
+
+
+<p class="wp-block-paragraph">例として、ブロックチェーンの1つであるAvalancheのトランザクションの概要をまとめたダッシュボードを見てみましょう。1段目はAvalancheのロゴとタイトルです。<br>2段目は直近7日間、直近30日間、全期間のトランザクションの合計です。<br>3段目以降は各メトリクスの集計結果をチャートや値として示しています。</p>
+
+
+
+<p class="wp-block-paragraph">このように複数のチャートをダッシュボードでまとめることができます。<br>また、常に最新の状態に更新されるようになっているため、更新のために分析をやり直す必要はありません。</p>
+
+
+
+<figure class="wp-block-image is-style-border"><img decoding="async" src="https://lh3.googleusercontent.com/WgKkPQcauIzAb4TatR9viFRJpgIAsUMdhSz1lCrAoEopZctvTuNzuLwpI3N6mNZKH9pHpvr8XLT_d4_uoD-Mlp3v5TcFQQX_ENGs85F3ko06G6NMAGRzYgIxUTxaFjikjwy7qujhW8eVcRiEJyvEu4qplR067e6_RYvZB71ZPcGdtGnzu9K2U1ycDg" alt=""/><figcaption><a href="https://www.footprint.network/@enmai/Avalaunche-Transaction-Dashbord" target="_blank" rel="noreferrer noopener">https://www.footprint.network/@enmai/Avalaunche-Transaction-Dashbord</a></figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">チャートを作成しよう</h2>
+
+
+
+<p class="wp-block-paragraph">ここからはチャート機能の利用方法について説明します。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Footprint Analyticsでは2つの方法でオンチェーン分析が可能です。</strong></p>
+
+
+
+<p class="wp-block-paragraph"><span class="swl-marker mark_yellow"> １つ目はドラッグ＆ドロップの操作のみでデータの選択や集計を行う方法です。</span>分析するブロックチェーンの選択や注目するメトリクスを視覚的に選択できるため簡単にオンチェーン分析が始められます。こちらは初級者向けのサービスです。</p>
+
+
+
+<p class="wp-block-paragraph"><span class="swl-marker mark_yellow"> ２つ目はSQLクエリを記述しながらデータの選択や集計を行う方法です。</span>SQLと呼ばれるプログラミング言語を使用する必要があるため、上級者向けのサービスです。複雑な計算や独自のテーブルを使用した分析が可能なため、より高いレベルの分析を行うことができます。</p>
+
+
+
+<p class="wp-block-paragraph">今回は1つ目のドラッグ＆ドロップの操作のみで分析するサービスについて解説します。<br>「New Chart」をクリックして始めましょう。</p>
+
+
+
+<figure class="wp-block-image is-resized is-style-border"><img decoding="async" src="https://lh5.googleusercontent.com/4r70niUUQKg253YcyUoI2zJHeroQ-7SBUQndmYyY-nvGhJcUhqQ7ZyVwHY3ZfYW1GXSOV1sYhqWpg2BI1ctuuSMMx4LSW6grKj_SbNKjQ8vfA0G6e_iVMZmN-2UQ6HiPHOma9nsepQikEssV-i0mL6rZmFiptfAN45UuD2566D6zQ5Hik6UUMT-OJA" alt="" width="585" height="601"/></figure>
+
+
+
+<p class="is-style-big_icon_point wp-block-paragraph"><strong>例として「分散型取引所で最も人気のあるUniswapにおけるEthereumのTVL」を可視化してみましょう</strong>！！</p>
+
+
+
+<ul class="-list-under-dashed wp-block-list"><li><strong>分散型取引所（DEX：Decentralized Exchange）</strong><br>ユーザー間での暗号資産取引を調整するブロックチェーンベースのアプリケーション</li><li><strong>TVL：Total value locked</strong><br>どれだけの仮想通貨が預けられているかを示す指標</li></ul>
+
+
+
+<h3 class="is-style-index wp-block-heading">1. <strong>テーブル選択</strong></h3>
+
+
+
+<p class="wp-block-paragraph">はじめにデータ抽出元となるテーブルを選択します。</p>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://lh6.googleusercontent.com/btm0q8L-J4e5GcqvrrhJ2m0cyn_nYaFluv4xlxGGXK06Ajf3EvSWGPco2BL1Y_2ZUbKy6m3sFpfjjGvEBGq-2ZDVtXA8VrJAQZK7IQsuN_vE4GzSNHrJ6SQB3pcPCVb9ShIZtWmT5oqf56MDOGhB0fiBf0u3vuU3WE3IHioFzY1YCIQ8aGfmGMlUhg" alt="" width="900" height="318"/></figure>
+
+
+
+<p class="wp-block-paragraph">今回はDEXのデータを使用するためNFTドメインの「defi_protocol_daily_stats」を使用します。<br>このテーブルは、異なるDeFiプラットフォームのTVLやボリュームなどの日次データを分析することができます。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">また、テーブル名は以下の命名規則に従っています。</p>
+
+
+
+<p class="wp-block-paragraph"><em>_info</em>：Footprint が保持する基本情報テーブルであり、データ連携のハブとして使用します。</p>
+
+
+
+<p class="wp-block-paragraph"><em>_daily_stats</em>：1日単位に集約されたデータであり、Footprintで扱う最小単位のデータです。</p>
+
+
+
+<p class="wp-block-paragraph"><em>_token_transfers</em>：オンチェーントークンのフロー履歴データです。</p>
+
+
+
+<p class="wp-block-paragraph"><em>_transactions</em>：オンチェーン上のトランザクションデータであり、一意に決まるハッシュ値を保持します。</p>
+
+
+
+<p class="wp-block-paragraph"><em>_deprecated</em>：既に使用されていないテーブルです。（非推奨）</p>
+</div>
+
+
+
+<h3 class="wp-block-heading">2. データの加工</h3>
+
+
+
+<p class="wp-block-paragraph">次に指定したテーブルから目的のデータを抽出します。<br>ページ右上の「Advanced」で他テーブルとの結合やデータのフィルタリングができます。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/IN7D3L0-H3HCaFZAUkHM3NsLlVJkDwL4oYp2OayDWNUvz5Oqxa4pMMzx-oO7mMxwDpOJlJ8q0GhbfoaeTaUMk_ACGHB_o3vyFXEihLDi2TYVUCire-dYP1fZ2EkX6DQFdoQwCLzOOVWg-bZUdCL41npQb6gXRzEEgyaPizzaaiM9wcnCi1sIcmWQRQ" alt=""/></figure>
+
+
+
+<h4 class="wp-block-heading">フィルタリング</h4>
+
+
+
+<p class="wp-block-paragraph">「UniswapのEthereumのTVL」について知りたいため、以下の条件をFilterに指定します。</p>
+
+
+
+<div class="wp-block-group is-stack is-vertical is-layout-flex wp-container-core-group-is-layout-4fc3f8e1 wp-block-group-is-layout-flex">
+<ul class="wp-block-list"><li>Protocol Name = [Uniswap, Uniswap v2, Uniswap v3]</li><li>Chain = [Ethereum]</li></ul>
+</div>
+
+
+
+<h4 class="wp-block-heading">データ集約</h4>
+
+
+
+<p class="wp-block-paragraph">Uniswapはバージョンがv1からv3まであるため、今回は月ごとのTVL合計値と累積和をSummerizeで集約します。</p>
+
+
+
+<ul class="wp-block-list" id="block-a1026a45-d212-4913-ac19-042cb8bb1f1a"><li>集約対象＝[Sum of Tvl, Cumulative sum of Tvl]</li><li>集約方法 = [on Date: Month]</li></ul>
+
+
+
+<p class="wp-block-paragraph">集約では平均値、最大値、最小値、累積値などを算出できます。<br>その他「Sort」でデータのソートや「Custom column」で任意の関数を適用させることができます。</p>
+
+
+
+<h3 class="wp-block-heading">3. グラフの作成</h3>
+
+
+
+<p class="wp-block-paragraph">データを可視化します。</p>
+
+
+
+<p class="wp-block-paragraph">Advancedページ下の「Visualize」か編集ページ右上の「Visualization」で抽出・加工したデータからグラフ作成できます。<br>下記のように様々な種類のグラフを選択できます。</p>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://lh3.googleusercontent.com/TQhwxNdkXtJzbHtFr3RFEF_CbIqR6fHoMjxvKF0zpuNScZ7NsJniUDOfkB4c81zz2uxKLoHkSTpqCQJ53OIpn4p62zrUQOZpGPl2sDeaR9Bzdv0nnTdD5pAICtjR5XKB2zsqPY_tHLh0iLfKXjt_J7W7HGtEdiDkEmjEg_TQQ35pFhnGQggtzoiFkg" alt="" width="178" height="459"/></figure>
+
+
+
+<p class="wp-block-paragraph">今回はエリアチャートを使用することにします。また、Settingでグラフの編集を行い、最終的に完成したグラフがこちらです。各月のTVLの値とTVLの累積和を可視化しました。最後に右上の「Save」でグラフを保存します。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/axhML7hezv0Sz1d331oe6uAnOP248XDFSsTf_ECDCvCAQfPSPnJ7yij4Wvp35IVwdNWNAU4w2NxzMy_h6TbQCHSoK7_e-rHlKweQjoDyDwZ3VqUUtYqLmdXn6C28yPBSTYi-2yvcXNC5j0Ce3pprodoGMk4k1RA6JywA8Tsp7Uo7zXU_gypkGTfXHQ" alt=""/></figure>
+
+
+
+<p class="wp-block-paragraph">グラフからは2021年12月をピークにUniswapにおけるEthereumのTVLの増加は減少傾向にあるとわかりますね。最近は、MakerDAOやSushiSwapなどの競合が台頭してきている点や、暗号資産市場全体の冷え込みによる影響があるのかもしれません。</p>
+
+
+
+<h2 class="wp-block-heading">ダッシュボードを作成しよう</h2>
+
+
+
+<p class="wp-block-paragraph">最後にダッシュボードを作成してみましょう。</p>
+
+
+
+<p class="wp-block-paragraph">ダッシュボードでは自身が作成したチャートの他に説明などをテキストで追加や、画像や動画のアップロードが可能です。作成はホーム画面の「Create」から「New Dashboard」を選択して始めます。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/TePymNxlUYxvqVMBpNdkBThAC7xTFZcPRmHlWf5VkSWDwKp02BOuRCU4XAzcdVtSXpFjsYDsv4eMMVmGhV5QEzdFqG7q85zFdjvrGihsG2RLNH88Hi5yGJkXmQzjIQbuaPEmNyI7wFbSO_CIqjuIQ1RoR6deVkfL_vJnHk2OJo7KybYl5pl8RjegCA" alt=""/><figcaption>一時的にチャートの表示がエラーとなっています。</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">「Add Chart」を選択すると、既に作成したチャートの一覧が表示されるため、ダッシュボードに追加したいチャートを選択してください。各コンテンツの配置やサイズを調整することで簡単にダッシュボードを作成できます。最後に「Save」をクリックして保存すれば完成です。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/LLZtz4X7SZdo8_6aTJi_H1ilIMjUzPggR4ovvSM1eeX0_ZQc1K_gxJLYP7ITIqjkslfd8koQzke-LMmmdPbG9YX89TJx2CeXUODUdl_-mJ5m_ij-risnFPBgC1F2aFG0b7cTeokp9EIcfas2pT60M3AXs9L0S3VoqH9-fKH79KbuyvmFgOaz0UoN7Q" alt=""/><figcaption><a href="https://www.footprint.network/@TATSUKI/Sample-Dashboard" target="_blank" rel="noreferrer noopener">https://www.footprint.network/@TATSUKI/Sample-Dashboard</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">ダッシュボードのリンクを作成すればSNSなどで共有することも可能ですね。</p>
+
+
+
+<h2 class="wp-block-heading">まとめ</h2>
+
+
+
+<p class="wp-block-paragraph">今回はオンチェーン分析プラットフォームのFootprint Analyticsについて紹介しました。</p>
+
+
+
+<p class="wp-block-paragraph">チャートやダッシュボード作成がドラッグ＆ドロップの簡単な操作でできることが分かったのではないでしょうか。類似サービスにSQLを使用しオンチェーン分析を行うDuneというプラットフォームがありますが、直感的に操作できる点に関してはFootprint Analyicsがお勧めです。</p>
+
+
+
+<p class="wp-block-paragraph">Duneについては以下の記事で紹介しています。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/名称未設定2のコピー.png?fit=300%2C157" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="http://fungibleanalyst.com/howtouse-duneanalytics/">Web3の分析はどうやる？Dune AnalyticsならSQLだけでスグに分析できる</a>
+						<span class="p-blogCard__excerpt">暗号資産、NFT、DeFiなどのWeb3時代における各サービスはブロックチェーン技術の上に成り立っています。Web2時代では取引データを企業が中央集権的に収集していましたが&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<p class="wp-block-paragraph">今後もおすすめのダッシュボードやその他の機能についてもどんどん紹介していきたいと思います。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/howtouse-footprint/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">448</post-id>	</item>
+		<item>
+		<title>ビットコインを無料で獲得！？ウォレットアドレス作成と送金方法</title>
+		<link>http://fungibleanalyst.com/create-wallet-address/</link>
+					<comments>http://fungibleanalyst.com/create-wallet-address/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Sun, 21 Aug 2022 01:35:06 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[Web3]]></category>
+		<category><![CDATA[ウォレットアドレス]]></category>
+		<category><![CDATA[データ分析]]></category>
+		<category><![CDATA[ビットコイン]]></category>
+		<category><![CDATA[ブロックチェーン]]></category>
+		<guid isPermaLink="false">http://fungibleanalyst.com/?p=400</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-21-2.04.28.png?fit=1024%2C575" class="webfeedsFeaturedVisual" /></p>Web3時代の到来とともにブロックチェーンを用いたアプリケーション開発が盛んに行われるようになってきました。その一方で、ブロックチェーン上でどのように取引が実施されているのかを理解する事は容易ではありません。 今回は『ブ [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-21-2.04.28.png?fit=1024%2C575" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">Web3時代の到来とともにブロックチェーンを用いたアプリケーション開発が盛んに行われるようになってきました。その一方で、ブロックチェーン上でどのように取引が実施されているのかを理解する事は容易ではありません。</p>
+
+
+
+<p class="wp-block-paragraph">今回は『<a rel="noreferrer noopener" href="https://www.amazon.co.jp/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80-%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%82%A4%E3%83%BC%E3%82%B5%E3%83%AA%E3%82%A2%E3%83%A0%E3%80%81DApp%E9%96%8B%E7%99%BA%E3%81%BE%E3%81%A7-Bikramaditya-Singhal/dp/4274225372" data-type="URL" data-id="https://www.amazon.co.jp/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80-%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%82%A4%E3%83%BC%E3%82%B5%E3%83%AA%E3%82%A2%E3%83%A0%E3%80%81DApp%E9%96%8B%E7%99%BA%E3%81%BE%E3%81%A7-Bikramaditya-Singhal/dp/4274225372" target="_blank">ブロックチェーン実践入門: ビットコインからイーサリアム、DApp開発まで</a>』こちらの内容に基づいて、<strong><span class="swl-marker mark_yellow">プログラムコードを使用したウォレットアドレス作成とビットコインの送金方法</span></strong>について解説したいと思います。</p>
+
+
+
+<h2 class="wp-block-heading">はじめに</h2>
+
+
+
+<p class="wp-block-paragraph">Web3時代ではブロックチェーン技術を用いた様々なサービスが誕生しています。暗号資産取引やNFTトレードがその例ですが、これらの取引で発生するトランザクションは全てブロックチェーン上に記録されるようになっており、データの改ざんやデータ消失のリスクが限りなく小さくなっています。</p>
+
+
+
+<p class="wp-block-paragraph">それでは各トランザクションはブロックチェーン上でどのように管理されるのでしょうか。ブロックチェーン上での取引を理解するために、簡単なプログラムコードを動かしながら説明していこうと思います。</p>
+
+
+
+<p class="wp-block-paragraph">今回はブロックチェーンネットワーク上で取引を行うための第一歩として、プログラムコードを使用して、ビットコインを自身のウォレットアドレスへ送金する方法を解説します。本記事を読むことで、仮想通貨取引所やMetamask（メタマスク）などでウォレットプロバイダがどのようにウォレットアドレスを作成しているか理解できるはずです。</p>
+
+
+
+<p class="wp-block-paragraph">実験のために本物のビットコインを扱うことはせずに、同じ条件で動作する開発用のTestnetのビットコインを使用します。また、プログラム言語はJavascriptを用いておりますが、丁寧に説明していきますので安心してください。何をしているのかを理解することが重要ですので、コードの詳細部分は読み進めていただいても大丈夫です。</p>
+
+
+
+<div class="wp-block-group is-style-big_icon_point has-border -border01"><div class="wp-block-group__inner-container">
+<p class="wp-block-paragraph"><strong>本記事を読んでできるようになること</strong></p>
+
+
+
+<ul class="is-style-check_list wp-block-list"><li><strong><span class="swl-marker mark_yellow">BitcoinJSライブラリのセットアップ</span></strong></li><li><strong><span class="swl-marker mark_yellow">ビットコインを受け取るためのウォレットアドレスの作成</span></strong></li><li><strong><span class="swl-marker mark_yellow">ビットコインをテストネットからウォレットアドレスへ送金</span></strong></li></ul>
+</div></div>
+
+
+
+<h2 class="wp-block-heading">開発環境の準備</h2>
+
+
+
+<p class="wp-block-paragraph">ビットコインを取得する前にビットコインを受け取るためのお財布（ウォレット）を作成します。ウォレットにはブロックチェーン上の住所を示すアドレス（ウォレットアドレス）が付与されており、ビットコインのウォレットアドレスは30文字前後のランダムな文字列の並びとなっています。ビットコインを送金する際はこのウォレットアドレスを指定することになります。</p>
+
+
+
+<p class="wp-block-paragraph">ビットコインのウォレットアドレスの作成方法はいくつかありますが、今回はオープンソースのライブラリ「BitcoinJS」を利用し、プログラムによってウォレットアドレスを作成します。BitcoinJSはビットコイン向けのJavascriptライブラリで、トランザクションの作成やブロックチェーンネットワークへの送信が簡単にできます。</p>
+
+
+
+<p class="wp-block-paragraph">それではウォレットアドレス作成のための開発環境を準備しましょう。</p>
+
+
+
+<h3 class="wp-block-heading">Node.jsのインストール</h3>
+
+
+
+<p class="wp-block-paragraph">今回作成するプログラムはNode.jsを用いて動かします。開発環境が整っていない方は本手順に沿ってセットアップしてください。既にNode.jsが利用可能な方はBitcoinJSのセットアップまで読み進めていただいて大丈夫です。</p>
+
+
+
+<p class="wp-block-paragraph">私を含めて普段Pythonを使用している人は馴染みがないですが、Node.jsとはサーバーサイドのJavaScript実行環境です。<br>開発環境の設定は<a href="https://qiita.com/y_sone/items/08e3f8687092173b1d2f">M1 MacにnvmでNode.jsをインストールする &#8211; Qiita</a>の記事を参考にしました。</p>
+
+
+
+<h4 class="wp-block-heading">検証環境</h4>
+
+
+
+<ul class="wp-block-list"><li>2022/08/20実施</li><li>macOS Monterey 12.4</li><li>MacBook Air（M2、2022）</li></ul>
+
+
+
+<h4 class="wp-block-heading">nvmのインストール</h4>
+
+
+
+<p class="wp-block-paragraph">nvm（Node Version Manager）とはNode.jsのバージョン管理ツールです。<br>以下のコマンドをターミナルで実行します。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain" data-show-lang="0"><code>% curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+% . ~/.nvm/nvm.sh
+% nvm -v
+0.39.1</code></pre></div>
+
+
+
+<h4 class="wp-block-heading">Node.jsのインストール</h4>
+
+
+
+<p class="wp-block-paragraph">Node.jsとはサーバーサイドのJavaScript実行環境です。<br>LTSバージョンのNode.jsをインストールします。最後にバージョンが表示されればインストール終了です。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain" data-show-lang="0"><code>% nvm install --lts
+% node -v
+v16.17.0</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">nvmのインストールと同時にnpmも使用可能になります。<br>npm（Node Package Manager）とはNode.jsのモジュール管理ツールです。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain"><code>% npm -v
+8.5.0</code></pre></div>
+
+
+
+<h3 class="wp-block-heading">BitcoinJSのインストール</h3>
+
+
+
+<p class="wp-block-paragraph">Node.jsの実行環境が準備できたら、Node.jsアプリケーションを初期化し必要なライブラリをインストールします。</p>
+
+
+
+<h4 class="wp-block-heading">Node.jsアプリケーションの初期化</h4>
+
+
+
+<p class="wp-block-paragraph">任意の作業ディレクトリに移動しNode.jsアプリケーションを初期化します。<br>コマンドの説明はこちらで詳しく解説されていますので参考にしてください。</p>
+
+
+
+<figure class="wp-block-embed is-type-wp-embed is-provider-techacademyマガジン wp-block-embed-techacademyマガジン"><div class="wp-block-embed__wrapper">
+https://techacademy.jp/magazine/16151
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">コマンド実行内容は以下です。いくつか入力を求められますがEnterで進めてOKです。<br>作業ディレクトリ内にpackage.jsonが作成されていることを確認できれば初期化は完了です。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain" data-show-lang="0"><code>% npm init
+% package name: (tmp) sample
+% version: (1.0.0) 
+% description: 
+% entry point: (index.js) 
+% test command: 
+% git repository: 
+% keywords: 
+% author: 
+% license: (ISC) 
+% About to write to package.json:
+{
+  &quot;name&quot;: &quot;bitcoinjs-lib&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;&quot;,
+  &quot;main&quot;: &quot;index.js&quot;,
+  &quot;scripts&quot;: {
+    &quot;test&quot;: &quot;echo \&quot;Error: no test specified\&quot; && exit 1&quot;
+  },
+  &quot;author&quot;: &quot;&quot;,
+  &quot;license&quot;: &quot;ISC&quot;
+}</code></pre></div>
+
+
+
+<h4 class="wp-block-heading">各種ライブラリのインストール</h4>
+
+
+
+<p class="wp-block-paragraph">今回のデモで使用するライブラリをインストールします。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain" data-show-lang="0"><code>％ npm install --save bitcoinjs-lib bip39 bip32 tiny-secp256k1</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">以上で開発環境の作成とライブラリの準備は終了です。</p>
+
+
+
+<h2 class="wp-block-heading">ウォレットアドレスを作成する</h2>
+
+
+
+<p class="wp-block-paragraph">ここからはビットコインを受け取るためのウォレットアドレスを作成します。<br>btc.jsファイルを任意のエディタで作成し以下のコードをコピペしてください。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-js" data-file="btc.js" data-lang="JavaScript"><code>// ①ライブラリをインポートする
+const btc = require(&#39;bitcoinjs-lib&#39;);
+const bip39 = require(&#39;bip39&#39;);
+const ecc = require(&#39;tiny-secp256k1&#39;);
+const {BIP32Factory} = require(&#39;bip32&#39;);
+const bip32 = BIP32Factory(ecc);
+
+// ②ビットコインのテストネットワークを指定する
+var network = btc.networks.testnet;
+var path = `m/49&#39;/1&#39;/0&#39;/0`
+
+// ③ランダムなニーモニックを生成しシードを取得する
+const mnemonic = bip39.generateMnemonic();
+const seed = bip39.mnemonicToSeedSync(mnemonic)
+
+// ④ウォレットアドレス（鍵ペア)を作成する
+const root = bip32.fromSeed(seed, network);
+const node = root.derivePath(path);
+const p2pkh = btc.payments.p2pkh({
+    pubkey: node.publicKey,
+    network: network,
+});
+
+// 作成した鍵ペアを表示する
+console.log(`
+Key:
+    Public = ${p2pkh.address}
+    Private = ${node.toWIF()}
+`);
+</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">コードの説明は以下の通りです。<br>①使用するライブラリを初期化します。<br>②今回はビットコインのテストネットワークを使用します。<br>③ウォレットアドレス用のランダムな文字列（ニーモニック）からランダムシードを作成します。<br>④ランダムなシードをビットコインのテストネット用のウォレットアドレスに変換します。</p>
+
+
+
+<p class="wp-block-paragraph">作成したプログラムをNode.jsで実行します。<br>Publicに「<strong>mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy</strong>」と表示されました。この文字列がウォレットアドレスです。<br>Privateに表示された文字列は秘密鍵であるため、他人に知られないようにしましょう。</p>
+
+
+
+<div class="hcb_wrap"><pre class="prism line-numbers lang-plain"><code>％ node btc.js
+Key:
+    Public = mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy
+    Private = [ここは秘密鍵のため非表示]</code></pre></div>
+
+
+
+<p class="wp-block-paragraph">以上でウォレットアドレスの作成は終了です。</p>
+
+
+
+<h2 class="wp-block-heading">ビットコインを手に入れる</h2>
+
+
+
+<p class="wp-block-paragraph">それでは先ほど作成したウォレットアドレスにビットコインを送金してみます。</p>
+
+
+
+<p class="wp-block-paragraph">今回はビットコインのテスト用のネットワークTestnetを使用します。Testnetとはビットコインの開発用のネットワークであり、価値を持たないコインであるため円やドルへの変換はできません。本物のビットコインが取引されるMainnetと同じ条件で動作しており、開発時の実験環境として使用できます。</p>
+
+
+
+<p class="wp-block-paragraph">Testnet用のコインを獲得する簡単な方法は<strong>Faucet</strong>と呼ばれるサービスを使用することです。ウェブで「Faucet」と検索すれば色々出てくるので、その時点で使用できるサービスを選んでください。Testnet用のコインの流通量が不安定なため、急にサービスが終了する場合があります。<a href="https://en.bitcoin.it/wiki/Testnet#Faucets" data-type="URL" data-id="https://en.bitcoin.it/wiki/Testnet#Faucets" target="_blank" rel="noreferrer noopener">Bitcoin Wiki</a>にもいくつかのFaucetサービスが記述されているため参考にしてください。</p>
+
+
+
+<p class="wp-block-paragraph">事前に作成したウォレットアドレス「<strong>mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy</strong>」を指定し、0.000123 coinの少量のビットコインを申請します。数秒後にトランザクションが完了したというメッセージが表示され、ビットコインが指定のウォレットアドレスに送金されたことがわかります。</p>
+
+
+
+<figure class="wp-block-image is-resized is-style-border"><img decoding="async" src="https://lh4.googleusercontent.com/ajDfVsKs7bTfm7KT4y81Yo5Ditv0H6zKOygGrmbTkJlslmvaNZcCKBjjCTfXjMIJau_0NEHsgb6BDSdC890m7-zepyfSPxXZjALYZ1OGMLqfkTJCTU3o98rmeF_ibjWHQVpsEr4vYAK_QeIhWu7u2KM" alt="" width="900" height="507"/><figcaption>2022/08/20時点で利用可能なこちらのFaucetを使用: <a rel="noreferrer noopener" href="https://bitcoinfaucet.uo1.net/" target="_blank">https://bitcoinfaucet.uo1.net/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">試しに別のプロバイダから今回のトランザクションがTestnetに記録されているか確認してみます。<a rel="noreferrer noopener" href="https://live.blockcypher.com/btc-testnet/" data-type="URL" data-id="https://live.blockcypher.com/btc-testnet/" target="_blank">BlockCypher</a>から「<strong>mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy</strong>」のウォレットアドレスを検索してみると、今回のトランザクションの詳細を確認できました。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/nBGKWKOSWtdUzbRsH8D27AKOoce2MR2vc74SucTPZL8TLMrVHdb5ki7LnTiLgP7qKdqkvMAHFzZ17HV1NHXcTxL30Wiy7zIYHlgJGeXBrOR-UkHU2qNud2RIDlGDmdFtswJECJvMUW3In0N8u-ckF0A" alt=""/><figcaption><a href="https://live.blockcypher.com/btc-testnet/address/mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy/" target="_blank" rel="noreferrer noopener">https://live.blockcypher.com/btc-testnet/address/mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">「tb1qwq2n7ulcg04lujwp0946nqv9hme835rxqlum2m」から「mx2TR7DLFxJsLTyhdr1vFLitG3emFBvpxy」に送金されていることが確認できました。</p>
+
+
+
+<h2 class="wp-block-heading">まとめ</h2>
+
+
+
+<p class="wp-block-paragraph">いかがだったでしょうか、今回はプログラムコードを使用してウォレットアドレスを作成し、ビットコインのテストネットから少量のビットコインを取得する流れを説明しました。</p>
+
+
+
+<p class="wp-block-paragraph">実際のウォレットアドレスの取得や暗号資産取引では専用のアプリケーションやサービスがあるため今回のような手順で実施することは少ないですが、プログラムを作成することで内部の動作を理解できたのではないでしょうか。</p>
+
+
+
+<p class="wp-block-paragraph">今後は取得したコインを別のアドレスに送金する方法などについて説明したいと思います。</p>
+
+
+
+<p class="wp-block-paragraph">その他トブロックチェーン分析の方法についての紹介なども行っていますので、併せてチェックしてみてください！</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.33.24.png?fit=300%2C169&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/onchain-analysis/">はじめてのオンチェーン分析〜基礎から分析方法まで徹底解説！〜</a>
+						<span class="p-blogCard__excerpt">この記事ではオンチェーンデータの分析方法について、初心者の方でも押さえておくべき基礎知識と分析の始め方について紹介します。 暗号資産やNFTアートなど最近よく聞&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/create-wallet-address/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">400</post-id>	</item>
+		<item>
+		<title>初心者でもわかるオンチェーン分析！Glassnodeで暗号市場を分析しよう</title>
+		<link>http://fungibleanalyst.com/howtouse-glassnode/</link>
+					<comments>http://fungibleanalyst.com/howtouse-glassnode/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Sat, 13 Aug 2022 10:41:42 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[Web3]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<category><![CDATA[データサイエンス]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=358</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.05.14.png?fit=1024%2C585" class="webfeedsFeaturedVisual" /></p>本記事ではオンチェーン分析プラットフォームであるGlassnodeについて紹介し、分析の始め方や各種サービスについて解説します。 ここ数年で暗号資産やNFTなどの言葉を聞く機会が増えてきたのではないでしょうか。これらのサ [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.05.14.png?fit=1024%2C585" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">本記事ではオンチェーン分析プラットフォームであるGlassnodeについて紹介し、分析の始め方や各種サービスについて解説します。</p>
+
+
+
+<p class="wp-block-paragraph">ここ数年で暗号資産やNFTなどの言葉を聞く機会が増えてきたのではないでしょうか。これらのサービスでは個人間の取引を基本とし、誰もがいつでも自由に売り買いできる仕組みが実現されています。ここで使用される技術がブロックチェーンであり、我々の取引は全てブロックチェーン上に記録されています。オンチェーン分析では、ブロックチェーン上に記録された取引データからデータ分析によってインサイトを得ることを目指します。</p>
+
+
+
+<p class="wp-block-paragraph">オンチェーン分析プラットフォームについてはこちらの記事でまとめています。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-17-11.47.19.png?fit=300%2C169&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/analysis-platform/">ブロックチェーンデータ分析プラットフォーム5選</a>
+						<span class="p-blogCard__excerpt">ブロックチェーン上のトランザクションデータは誰もが取得可能であり、膨大なトランザクションデータの活用方法は様々です。今回はブロックチェーンデータ分析に注目し&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<p class="wp-block-paragraph">それでは、暗号資産取引データや分析ツールを提供するGlassnodeについて紹介していこうと思います。</p>
+
+
+
+<h2 class="wp-block-heading">Glassnodeとは</h2>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/172j33hX5reMiobIdXxRwM15_mq5zNTWHTtxY3XGdy48MFohmh_LnIMF4gopa4vCz-a7_g6VVjou3AuGiE2-1Zsg-wpCU13rkQDHZijR22cuMHA1ua_cb7k8KHKL6GQkDQpgVyGTDBlkDlHqV5bAV-g" alt=""/><figcaption><a href="https://glassnode.com/">https://glassnode.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Glassnodeとは、暗号資産市場における投資取引の意思決定をサポートするためのデータ・分析ツール・教育コンテンツなどを提供するプラットフォームです。</p>
+
+
+
+<p class="wp-block-paragraph">2018年に設立したスイスのglassnode社によって運営されており、大量の異なるデータソースを集約・視覚化するデータ分析ツールを提供し、ブロックチェーンや暗号業界全体の活動に関する分かりやすく実用的で様々な洞察を提供しています。</p>
+
+
+
+<h3 class="wp-block-heading">料金プラン</h3>
+
+
+
+<p class="wp-block-paragraph">Glassnodeのプラットフォーム利用は基本的に無料ですが、高頻度のアクセスや粒度の細かいデータを確認するためには有料メンバーになる必要があります。個人の使用では無料のStandartプランで十分です。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/s24OR2l8D4CqRd-F0I-LduwMwR019UmaGVzgJE_X7oMUCJNNCYrKwX7vx-wTkDs-VZeByEWC7qPMKIi3tm1dPBDq5pU-_h2kugO1zkdyvRMc0DPAO1IDjKqeHOXW_uqcFLDhsqFExSq2F2aKnt-uN6s" alt=""/><figcaption><a href="https://studio.glassnode.com/pricing">Pricing &#8211; Glassnode Studio &#8211; On-Chain Market Intelligence</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Glassnodeの主なサービスは分析ツールを提供する<strong><a href="#studio">Glassnode Studio</a></strong>、専門家による分析結果や洞察を提供する<strong><a href="#insights">Glassnode Insight</a></strong>、オンチェーン分析のための教育コンテンツを提供する <strong><a href="#academy">Glassnode Academy</a></strong>があります。</p>
+
+
+
+<p class="wp-block-paragraph">以下ではこれら3つのサービスの詳細について解説していきます。</p>
+
+
+
+<h3 class="wp-block-heading">利用可能なトークン</h3>
+
+
+
+<p class="wp-block-paragraph">Glassnode Studioで利用可能なトークンは以下となります。</p>
+
+
+
+<p class="wp-block-paragraph">主要な暗号資産は<strong>ビットコイン・イーサリアム・ライトコイン</strong>の3つです。NFT取引で人気のあるSolanaや分散型アプリケーション（dApp）構築で有名なAvalancheなどには対応していない点は残念です。暗号資産取引に関するメトリクスの分析が中心となりそうですね。</p>
+
+
+
+<p class="wp-block-paragraph">また、<strong>10種類のステーブルコイン</strong>が利用可能です。ステーブルコインとは価格変動（ボラティリティ）の少ない通貨を指しており、価格が安定している点が特徴です。法定通貨を担保としているUSDT（1USDT=1米国ドル）や暗号資産を担保としているDAIなどがあります。</p>
+
+
+
+<p class="wp-block-paragraph">その他、投資取引で利用される<strong>DeFiトークン</strong>やイーサリアムブロックチェーンと互換性のある<strong>ERC-20トークン</strong>などのメトリクスが利用可能です。</p>
+
+
+
+<h2 class="wp-block-heading" id="studio">Glassnode Studio</h2>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="514" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03-1024x514.png?resize=1024%2C514&#038;ssl=1" alt="" class="wp-image-364" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03.png?resize=1024%2C514 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03.png?resize=300%2C151 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03.png?resize=768%2C386 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03.png?resize=1536%2C772 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-13-19.09.03.png?resize=2048%2C1029 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://studio.glassnode.com/">Glassnode Studio</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Glassnode Studioはプラットフォーム内の中心的なサービスであり、ビットコインやイーサリアムなどの暗号資産取引データと分析ツールが使用できます。</p>
+
+
+
+<p class="wp-block-paragraph">「市場でどれだけのユーザーが取引を行なっているのか？」「各取引所に流入する暗号資産の量はどのくらいか？」「新たにいくら暗号資産が発行されているのか？」など、通常のトレーディングビューでは取得できないデータを確認できます。</p>
+
+
+
+<p class="wp-block-paragraph">Glassnode Studioの実際のインターフェースを見てみます。上図はビットコイン取引のアクティブアドレス（オレンジ）と価格（黒）の推移をチャート機能を使って表示しました。このように複数のメトリクスの表示や対数変換などのスケール変更が簡単にできます。</p>
+
+
+
+<p class="wp-block-paragraph">ここからはGlassnode Studioで利用できる分析機能をみていきましょう。詳細は<a href="https://docs.glassnode.com/readme/glassnode-studio">公式ドキュメント</a>で確認できます。</p>
+
+
+
+<div class="wp-block-group"><div class="wp-block-group__inner-container">
+<h3 class="wp-block-heading">Charts</h3>
+</div></div>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh5.googleusercontent.com/T0J0sPjS4eW8lN0ZtFUQq5wz6EiJRiZPZYYsxkFMAQvO3_58_ravBtcLUZmEIufV3d-0LqTazLk0in3biOMOrjXG7oKFrlERge-7xzOFgjjAsk9xmCbH8395qLJiVij0F7M1OdZpxi0b3Rt6BzpfZ3M" alt=""/><figcaption><a href="https://studio.glassnode.com/metrics" target="_blank" rel="noreferrer noopener">https://studio.glassnode.com/metrics</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Charts（チャート）はGlassnode Studioの中心的なサービスです。日々増加するオンチェーンデータに対して様々なメトリクスを可視化し、投資取引に関する実用的な洞察を得ることができます。</p>
+
+
+
+<h3 class="wp-block-heading">Workbench</h3>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/oUaZX6N3NNPqOPaMCYQ4NsCsu4tl3PTy9imtUegKrfy5R8Gj9zZZD28EUSoQQ9ijUXBz6RCQBQivUjoX1Cvwzu9lLwFWI_FzCDLvccqErce84VocpVXPBKaTnIg1P9Ho--jCwSCZhcyZuQtJniSikpA" alt=""/><figcaption><a href="https://studio.glassnode.com/workbench" target="_blank" rel="noreferrer noopener">https://studio.glassnode.com/workbench</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Workbench（ワークベンチ）では独自のグラフを作成することができます。複数メトリクスの比較や、関数や数式によるデータの変換が可能です。</p>
+
+
+
+<h3 class="wp-block-heading">Dashboards</h3>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh3.googleusercontent.com/8xSwa-8mABgh67c16jr9dxlVReA-RkxFnhZOFSJvXBix349Ue9sYmkvVoiwUx3GYLMUg6zBoxA2q0ECZAdToYiuSsowmP3w8wnyoMNhRfcoMg457MF9O7ylRfD4tFUK6mZ2XPpO2PPVU6bd3WBDI9PQ" alt=""/><figcaption><a href="https://studio.glassnode.com/dashboards" target="_blank" rel="noreferrer noopener">https://studio.glassnode.com/dashboards</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Dashboards（ダッシュボード）ではチャートやワークベンチで作成したグラフを整理する場所で、独自のカスタムビューが作成できます。さらに画像やビデオを追加することでより充実したダッシュボードの作成が可能です。</p>
+
+
+
+<h3 class="wp-block-heading">TradingView</h3>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/ljwRiuLH1pOTZ-4G2wf7puON5yjQY7kz_NuY8LkRl1qDVjtC-A-RVmNCXT42PioBPGFam52NlewejSse22WFN8Ut-cKOcJfOsp1Xz8GUq-WG_W8sTu-kZx2XRvw2TQEn68L84aqJOUwrdUjaI3eSC3I" alt=""/><figcaption><a href="https://studio.glassnode.com/trading_view">https://studio.glassnode.com/trading_view</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">TradingView（トレーディングビュー）ではお気に入りのチャートを使用し、より実用的な可視化機能を提要します。<a href="https://jp.tradingview.com/">TradingView</a>の統合によって投資取引の意思決定をサポートする便利な機能をGlassnodeの様々なメトリクスに適用できます。</p>
+
+
+
+<h3 class="wp-block-heading">Alerts</h3>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://lh3.googleusercontent.com/ocfIVATuLqqYESaAtp-N3TTD0tpoH8-Xnxbxbcw0sB0tcsAoWtuM0Z7dWfI5_Irzbftw_mv0RYCakyqXrR92G677UI_o6oz2ewHMKBsoET8Go54ckDGaS_dzEjBsnC8rwRfKyUPoLfsSFPncPCN-Wp0" alt="" width="568" height="498"/><figcaption><a href="https://studio.glassnode.com/alerts" target="_blank" rel="noreferrer noopener">https://studio.glassnode.com/alerts</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Alerts（アラート）ではお気に入りの指標に対してアラートを作成し、変動に対してトリガーがかかるとメールやSNSに通知することができます。重要なタイミングを逃すことを防ぐことができます。</p>
+
+
+
+<h3 class="wp-block-heading">Pulses</h3>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://lh3.googleusercontent.com/mPuo6yp1TcPsf3AzyvXnppnU37qIHB6Go2yEpyGdkJ0D_ST47WudJixk50ws66EpPDcKiTNEKrFjrXjQYhWcKZVGRfksFy4oL0Lwknn5XlcDU1HesXVoGFpRc8p1pz0B7d6UXKbqb6LuOEvbsxXVKZc" alt="" width="800" height="583"/><figcaption><a href="https://studio.glassnode.com/pulses" target="_blank" rel="noreferrer noopener">https://studio.glassnode.com/pulses</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Pulses（パルス）は主要なオンチェーンメトリクスの現在の状態を素早く確認することができます。個々のチャート分析に入る前に暗号市場の全体動向を捉えることができます。</p>
+
+
+
+<h2 class="wp-block-heading" id="insights">Glassnode Insights</h2>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/ZykUfOlYpgKdPDYp-S9WBUgijvsNyzliU7FE1urtNzfcvQBVtn3njiE93sWEPRU0ijjS7LESS_t3apJ4wni7HtABRoOAHSYdAoxWZ_bx5epQA0zPAppxi4WZHey1ZXrE7mYpkcs7JY_iK1LLRsfm1Nk" alt=""/></figure>
+
+
+
+<figure class="wp-block-embed"><div class="wp-block-embed__wrapper">
+https://insights.glassnode.com/
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Glassnode Insightは暗号市場における最新の動向やアナリストによる分析レポートを提供するサービスです。</p>
+
+
+
+<p class="wp-block-paragraph">週次で公開されるニュースレーター（The Week Onchain Newsletter）やブロックチェーンの市場構造とネットワークに関する市場分析と最先端の研究成果をなどを発信しています。グローバルな経済メディアであるBloombergや暗号市場のニュースメディアであるCoindeskなどではGlassnode Insightの内容が取り上げられています。</p>
+
+
+
+<h2 class="wp-block-heading" id="academy">Glassnode Academy</h2>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh3.googleusercontent.com/9PuUhAg5cFlhTle5BLAagyX-9Cq2FQBREWlva0ogBj25U7pWkvsTKGbjjnQCFZJPdFwxXMTZmjqviGRz6PJMXoWre4XE1jdNxq2RR2LJ1MbMUVjWQ691WL8l7oVDv0_FDTpMOm9ltNNekb-RaZHmOZ4" alt=""/><figcaption><a href="https://academy.glassnode.com/" target="_blank" rel="noreferrer noopener">https://academy.glassnode.com/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Glassnode Academyはオンチェーン分析のための教育リソースを無料で提供しています。各種のメトリクスの解説や、アクティブアドレスや流入量といった複雑な指標まで、オンチェーンに関する知識を獲得できます。</p>
+
+
+
+<p class="wp-block-paragraph">Glassnode Academyの内容は実際のアナリストが長い時間をかけて開発したものであり、チュートリアル形式となっているのため体型立てて学習することができます。初学者の方はここから始めてみるのもいいかもしれません。</p>
+
+
+
+<h2 class="wp-block-heading">まとめ</h2>
+
+
+
+<p class="wp-block-paragraph">今回はオンチェーン分析プラットフォームであるGlassnodeについて紹介しました。</p>
+
+
+
+<ul class="wp-block-list"><li>Glassnode Studioによる分析</li><li>Glassnode Insightによる情報収集</li><li>Glassnode Academyによる学習</li></ul>
+
+
+
+<p class="wp-block-paragraph">以上の3つのサービスが基本的に無料で利用できるのは嬉しいですね。ぜひご自身の暗号資産取引や市場調査に活かしてみてはいかがでしょうか。</p>
+
+
+
+<p class="wp-block-paragraph">本メディアでは、現役のデータサイエンティストがWeb3時代におけるデータサイエンスについて情報を発信しています。最後までお読みいただきありがとうございます。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/howtouse-glassnode/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">358</post-id>	</item>
+		<item>
+		<title>はじめてのオンチェーン分析〜基礎から分析方法まで徹底解説！〜</title>
+		<link>http://fungibleanalyst.com/onchain-analysis/</link>
+					<comments>http://fungibleanalyst.com/onchain-analysis/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Sat, 06 Aug 2022 23:25:25 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<category><![CDATA[オンチェーン分析]]></category>
+		<category><![CDATA[データサイエンス]]></category>
+		<category><![CDATA[データ分析]]></category>
+		<category><![CDATA[ブロックチェーン]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=80</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.33.24.png?fit=1024%2C577" class="webfeedsFeaturedVisual" /></p>この記事ではオンチェーンデータの分析方法について、初心者の方でも押さえておくべき基礎知識と分析の始め方について紹介します。 暗号資産やNFTアートなど最近よく聞くようになった言葉ですが、みなさんはこれらのサービスがブロッ [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.33.24.png?fit=1024%2C577" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">この記事ではオンチェーンデータの分析方法について、初心者の方でも押さえておくべき基礎知識と分析の始め方について紹介します。</p>
+
+
+
+<p class="wp-block-paragraph">暗号資産やNFTアートなど最近よく聞くようになった言葉ですが、みなさんはこれらのサービスがブロックチェーンという技術によって成り立っていることはご存知でしょうか。ブロックチェーンはデータ管理方法の1つであり、現在の主流である企業や個人がデータを所有するのとは異なり、ネットワーク上にデータを分散させて所有します。ブロックチェーンの参加者がお互いにチェックし合うことで、データを安全に管理することを目指しています。</p>
+
+
+
+<p class="wp-block-paragraph">それではブロックチェーン上で行われる暗号資産取引やNFTトレードなどの取引に関するデータを、どのようにブロックチェーンから抽出し分析するのかについて解説していきたいと思います。</p>
+
+
+
+<h2 class="wp-block-heading">オンチェーンとは？</h2>
+
+
+
+<p class="wp-block-paragraph">オンチェーン分析の話に入る前に、ここではブロックチェーン周りの基本用語について説明します。すでに詳しい人は読み進めてください。また、オンチェーン分析に関する実践的な話はこちらで解説しております。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-17-11.47.19.png?fit=300%2C169&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/analysis-platform/">ブロックチェーンデータ分析プラットフォーム5選</a>
+						<span class="p-blogCard__excerpt">ブロックチェーン上のトランザクションデータは誰もが取得可能であり、膨大なトランザクションデータの活用方法は様々です。今回はブロックチェーンデータ分析に注目し&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<p class="wp-block-paragraph">タイトルにあるオンチェーンとは、ブロックチェーンにおける概念の一つであり、ブロックチェーン上に記録されて公開された取引（トランザクション）を指します。ここではブロックチェーン上での取引詳細については割愛しますが、ブロックチェーン上で実施された取引は、検証と認証の手続きの後に分散型公開台帳と呼ばれる台帳に修正・消去できない状態で反映されます。</p>
+
+
+
+<p class="wp-block-paragraph">まずは、オンチェーンとはブロックチェーン上に記録されている取引（トランザクション）であると認識いただくのが良いかと思います。</p>
+
+
+
+<h3 class="wp-block-heading">パブリックチェーン</h3>
+
+
+
+<p class="wp-block-paragraph">ブロックチェーンにはパブリックチェーンとプライベートチェーンの2種類が存在します。<br>パブリックチェーンは<strong>管理者が存在しない誰でも自由に参加可能なオープンなネットワーク</strong>です。</p>
+
+
+
+<p class="wp-block-paragraph"><br>パブリックチェーンはオープンであるが故に、全体の母数が不明であり悪意のある参加者がネットワークに参加している可能性があります。こうしたリスクに対しては、PoW（Proof Of Work：プルーフ・オブ・ワーク）やPoS（Proof Of Stake：プルーフ・オブ・ステーク）という仕組みによって、取引ごとにネットワーク参加者の総意を反映し整合性をとるようなプロセスを踏んでいます。この仕組みによって、データ改ざんや不正利用を防ぎ、データの透明性を担保しています。</p>
+
+
+
+<p class="wp-block-paragraph">一方で、ネットワーク参加者全員のコンセンサスを得る必要があることから、データの処理速度はプライベートチェーンと比べて遅い傾向にあります。参加者が増加するほどこのスケーラビリティ問題は深刻となるため、今後のブロックチェーン発展に向けて解決すべき問題だと言えます。</p>
+
+
+
+<p class="wp-block-paragraph">代表的例パブリックチェーンの例として、ビットコイン（BTC）やイーサリアム（ETH）などがあります。また、2022年にローンチされたAstar Network（ASTR）は日本発のパブリックチェーンであり、すでに海外取引所へ上場しているなど将来性が期待されています。</p>
+
+
+
+<h3 class="wp-block-heading">プライベートチェーン</h3>
+
+
+
+<p class="wp-block-paragraph">プライベートチェーンは<strong>ネットワークへの参加や取引実行の承認を行う管理者が存在するクローズドなネットワーク</strong>です。</p>
+
+
+
+<p class="wp-block-paragraph"><br>ネットワークへの参加や取引を管理者のもとで実施するため、パブリックチェーンで課題となっているスケーラビリティ問題が起きにくく、迅速なコンセンサスを得ることが可能です。また、悪意のあるデータが書き込まれるリスクを回避できるといった特徴があります。一方で、限られた参加者のみの取引となるため可用性と分断耐性が低くなるという側面もあります。</p>
+
+
+
+<p class="wp-block-paragraph">トランザクションの処理時間が短いことから、金融機関や企業内での実証実験や導入が進んでおり、オープンソースのHyperledger FabricやbitFlyerが開発したmiyabiが代表的な例です。</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><span class="swl-cell-bg has-swl-deep-02-background-color" data-text-color="white" aria-hidden="true"> </span></td><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-icon-size="l" data-icon-type="bg" data-text-color="white" aria-hidden="true"> </span>パブリックチェーン</strong></td><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-icon-size="l" data-icon-type="bg" data-text-color="white" aria-hidden="true"> </span>プライベートチェーン</strong></td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-text-color="white" aria-hidden="true"> </span>管理者</strong></td><td class="has-text-align-center" data-align="center">なし</td><td class="has-text-align-center" data-align="center">企業・金融機関・団体</td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-text-color="white" aria-hidden="true"> </span>ネットワークへの参加</strong></td><td class="has-text-align-center" data-align="center">自由</td><td class="has-text-align-center" data-align="center">許可制</td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-text-color="white" aria-hidden="true"> </span>承認作業</strong></td><td class="has-text-align-center" data-align="center">必要</td><td class="has-text-align-center" data-align="center">任意</td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-deep-02-background-color" data-text-color="white" aria-hidden="true"> </span>代表例</strong></td><td class="has-text-align-center" data-align="center">BTC・ETH・ASTR</td><td class="has-text-align-center" data-align="center">Hyperledger Fabric・miyabi</td></tr></tbody></table><figcaption>参考：<a href="https://gentosha-go.com/articles/-/14420" target="_blank" rel="noreferrer noopener">https://gentosha-go.com/articles/-/14420</a></figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">オンチェーン分析のメリット・デメリット</h2>
+
+
+
+<p class="wp-block-paragraph">承認プロセスを経たトランザクションは、オンチェーンデータとしてブロックチェーン上に記録されています。ここでは、オンチェーンデータを扱うことのメリット・デメリットついて説明します。</p>
+
+
+
+<h3 class="wp-block-heading">メリット</h3>
+
+
+
+<p class="wp-block-paragraph">オンチェーンのメリットとしてデータの透明性（transparency: トランスペアレンシー）があげられます。パブリックチェーンにおいてはトランザクションをいつでも誰でも閲覧できる状態にあります。また、ブロックチェーン技術によってデータ改ざんが容易でないため一貫性のあるデータを扱うことができます。</p>
+
+
+
+<p class="wp-block-paragraph">また、2009年にビットコインが誕生して以降のオンチェーン上のトランザクションは指数関数的に増加しており、日々蓄積されているトランザクションはすでにビッグデータとなっています。ビッグデータと機械学習/AIとの親和性は高く、今後データを活用したビジネスや新たなサービスが誕生し発展していくと考えられます。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh4.googleusercontent.com/SJmMqlUZyVuZ48MpCfq-WpYsek69rIARDvhmakgnZeb12-UTMZ3y92-7FTXdrnMzx0pALZdsBo7PvboEIF97Abd7ZJWgdRZFsY0p1t9sTpMBfTV6rYWTfVIxkV0oT3GWWWNgf3L4nQRtdDVZYa4mZZM" alt=""/><figcaption><a href="https://www.blockchain.com/charts/n-transactions-total" target="_blank" rel="noreferrer noopener">https://www.blockchain.com/charts/n-transactions-total</a></figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">デメリット</h3>
+
+
+
+<p class="wp-block-paragraph">オンチェーンにおけるデメリットは主に2つあります。</p>
+
+
+
+<p class="wp-block-paragraph">1つ目はトランザクションと個人の紐付けが困難であることです。データの修正・消去ができないオンチェーンの性質上、個人情報といったプライバシーに関するデータは取引時に公開しません。そのため、複数の取引を同じ人が実施した場合でも各取引は独立しており対応づけることが困難です。したがって、個人の属性情報とトランザクションを紐づけるための工夫が必要となります。</p>
+
+
+
+<p class="wp-block-paragraph">2つ目はオンチェーンデータを扱うことの難易度が高いことです。ブロックチェーン技術には偽装防止のための暗号化や複雑な認証アルゴリズムを含んでおり、各トランザクションは厳重に保護されているため、必要とするデータを取得・理解することは容易ではありません。</p>
+
+
+
+<p class="wp-block-paragraph">しかし、これらのデメリットを解消し簡単にオンチェーン分析を実現する分析プラットフォームがすでに存在しています。オンチェーンデータを扱う際の難しい部分はこのプラットフォームに任せて、我々は前処理が施された綺麗なデータで分析を始めることができます。</p>
+
+
+
+<h2 class="wp-block-heading">オンチェーン分析の例</h2>
+
+
+
+<p class="wp-block-paragraph">ここからはオンチェーン分析によってどのような情報が取得できるのかについて、パブリックチェーンの1つであるEthereum（イーサリアム）を例に紹介していきます。</p>
+
+
+
+<p class="wp-block-paragraph">またデータ取得とグラフ作成はDuneというオンチェーン分析プラットフォームを使用しており、<a rel="noreferrer noopener" href="https://dune.com/tatsuki/ethereum-overview" target="_blank">ダッシュボード</a>から詳細を確認できます。</p>
+
+
+
+<h3 class="wp-block-heading">例1：Price</h3>
+
+
+
+<p class="wp-block-paragraph">Ethereumはパブリックチェーンの1つであり、暗号通貨・スマートコントラクト・分散型アプリケーション（dApps）などの機能を持っています。Ethereumはビットコインのように暗号通貨を発行しており、その通貨はETH（イーサ）という単位で呼ばれています。</p>
+
+
+
+<p class="wp-block-paragraph">今回はEthereumが誕生した2015年からの1ETHあたりのUSD価格を1日ごとに算出しグラフを作成しました。2021年頃から急激な価格上昇がありましたが、最近は元の水準に戻っていることがわかります。また、2018年頃にも同様の価格変動があったように見えます。</p>
+
+
+
+<p class="wp-block-paragraph">このように自分でデータを集約し可視化することで新たな気づきが生まれることがあるかもしれません。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/Q5LU9cJTKyBpX8tNSQ1fub7A3E6bATpn1eX9cnZH4OznocOVexhICl5E_tQH3mhzth4W_hVNTUU_UMLfNdZmcOoHg0x60B8loeVxbPrLduFSSrJKY0GWEjmwiybfVf4JgMJov2LJtcZOPsrf6V6Wlag" alt=""/></figure>
+
+
+
+<h3 class="wp-block-heading">例2：Active Address</h3>
+
+
+
+<p class="wp-block-paragraph">アクティブアドレスとはブロックチェーン取引に置いて、一定期間に送受信者がどれだけ存在しているかを表す指標です。対象のブロックチェーンがどれだけ注目されており、活発に取引が行われているかを確認することができます。</p>
+
+
+
+<p class="wp-block-paragraph">今回は過去1年間におけるEthereumのアクティブアドレス数の推移をエリアチャートで可視化しました。上記のETHの推移では直近の1年間は激しい価格変動があったにもかかわらず、アクティブアドレスはほぼ一定に推移していることがわかります。つまりETHの価格によらず、Ethereumのトランザクションは発生していると言えます。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh3.googleusercontent.com/1IB02E82tsnJJ49t3t1kQR00uwGDg99BsjabKu0flLT-HS31V2zjeVVq6IUlSemEWGlKvAld8TOJRQrRRjkwrC7vF5PPILtdmJTPfJkU4ho1UDMDON7CPaK5V_IfxDtGzktrlO5ZNxGtsb4sC7hP-fY" alt=""/></figure>
+
+
+
+<h2 class="wp-block-heading">オンチェーン分析方法</h2>
+
+
+
+<p class="wp-block-paragraph">ここではオンチェーンデータを実際に分析する際のステップと方法について説明します。<br>オンチェーンデータは3つのステップで分析します。</p>
+
+
+
+<ol class="wp-block-list"><li>ターゲットのブロックチェーンから必要なデータを収集する</li><li>収集したデータに対して集計・グラフ作成を実施する</li><li>分析結果から考察によってインサイトを得る</li></ol>
+
+
+
+<h3 class="wp-block-heading">ブロックチェーンエクスプローラー</h3>
+
+
+
+<p class="wp-block-paragraph">1つ目のデータ収集はブロックチェーンエクスプローラーというサービスを用いることで、オンチェーンデータから生のトランザクションデータの取得が可能です。</p>
+
+
+
+<p class="wp-block-paragraph">各ブロックチェーンプロジェクトは独自のブロックチェーンエクスプローラーを提供しています。すでに特定のプロジェクトのデータが必要な場合はこちらから取得するといいでしょう。</p>
+
+
+
+<figure class="wp-block-table td_to_th_"><table class="has-fixed-layout"><thead style="--thead-color--bg:var(--color_deep02);--thead-color--txt:var(--swl-text_color--white)"><tr><th class="has-text-align-center" data-align="center">ブロックチェーンエクスプローラー</th><th class="has-text-align-center" data-align="center">URL</th></tr></thead><tbody style="--tbody-th-color--bg:#fff;--tbody-th-color--txt:var(--swl-text_color--black)"><tr><td class="has-text-align-center" data-align="center">Etherscan</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://etherscan.io/" target="_blank">https://etherscan.io/</a></td></tr><tr><td class="has-text-align-center" data-align="center">Binance smart chain</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://bscscan.com/" target="_blank">https://bscscan.com/</a></td></tr><tr><td class="has-text-align-center" data-align="center">Phantom</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://ftmscan.com/" target="_blank">https://ftmscan.com/</a></td></tr><tr><td class="has-text-align-center" data-align="center">Solana</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://solscan.io/" target="_blank">https://solscan.io/</a></td></tr><tr><td class="has-text-align-center" data-align="center">Avalanche</td><td class="has-text-align-center" data-align="center"><a href="https://avascan.info/">https://solscan.io/</a></td></tr><tr><td class="has-text-align-center" data-align="center">Polkadot Kusama</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://polkascan.io/" target="_blank">https://polkascan.io/</a></td></tr><tr><td class="has-text-align-center" data-align="center">XRP</td><td class="has-text-align-center" data-align="center"><a rel="noreferrer noopener" href="https://xrpscan.com/" target="_blank">https://xrpscan.com/</a></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">ブロックエクスプローラーを使用しトランザクションから必要なデータを得るためには、ブロックチェーン技術と暗号技術についての知識が必要です。また、トランザクションは日々増加しており、生データを扱うためにはある程度の計算リソースが必要となります。これらの課題から、より簡単にオンチェーン分析に取り組むことのできる分析プラットフォームの需要が高まっています。</p>
+
+
+
+<h3 class="wp-block-heading">分析プラットフォーム</h3>
+
+
+
+<p class="wp-block-paragraph">ブロックチェーンエクスプローラによるデータ収集をせずとも、簡単にオンチェーン分析を実現できる分析プラットフォームが存在します。個人でオンチェーン分析を始める人は、生データの収集と前処理は分析プラットフォームに任せて、データ加工やグラフ作成からスタートするのがいいでしょう。</p>
+
+
+
+<p class="wp-block-paragraph">以下ではオンチェーン分析プラットフォームを紹介します。</p>
+
+
+
+<h4 class="wp-block-heading">有料サイト</h4>
+
+
+
+<ul class="wp-block-list"><li>Glassnode（グラスノード）</li><li>Nansen（ナンセン）</li></ul>
+
+
+
+<h4 class="is-style-section_ttl wp-block-heading">Glassnode</h4>
+
+
+
+<p class="wp-block-paragraph">Glassnodeはオンチェーンメトリクスと財務メトリクスから、市場全体のトレンドを把握・理解することを目指したデータ分析プラットフォームです。</p>
+
+
+
+<p class="wp-block-paragraph">分析プラットフォームに加えて、、専門家による暗号市場分析やレポートを定期的に発信するGlassnode Insightsや、オンチェーンデータメトリクスや財務メトリクスを理解するためのGlassnode Academyという教育コンテンツを提供しています。</p>
+
+
+
+<figure class="wp-block-embed"><div class="wp-block-embed__wrapper">
+https://glassnode.com/
+</div></figure>
+
+
+
+<h4 class="has-text-align-center is-style-section_ttl wp-block-heading">Nansen</h4>
+
+
+
+<p class="wp-block-paragraph">Nansenは暗号資産の他にNFT（非代替性トークン）やDAO（自律分散型組織）などの分析もサポートしている分析プラットフォームです。</p>
+
+
+
+<p class="wp-block-paragraph">Nansen最大の特徴は、ブロックチェーン上のアドレスにあたるウォレットアドレスに対して、独自の機械学習アルゴリズムを用いたラベルづけを施したWallet Labelsを使用できる点です。Wallet Labelsを使用することで取引者のタイプや大口トレーダーの追跡など、投資判断や意思決定をサポートします。</p>
+
+
+
+<figure class="wp-block-embed"><div class="wp-block-embed__wrapper">
+https://www.nansen.ai/
+</div></figure>
+
+
+
+<h4 class="wp-block-heading">無料サイト</h4>
+
+
+
+<ul class="wp-block-list"><li>Dune（デューン）</li><li>Flipside Crypto（フリップサイドクリプト）</li></ul>
+
+
+
+<h4 class="is-style-section_ttl wp-block-heading">Dune</h4>
+
+
+
+<p class="wp-block-paragraph">DuneはPostgreSQLデータベースに集約されたオンチェーンデータを、SQLベースの分析ツールを提供する分析プラットフォームです。SQLとはデータベースの操作やデータ抽出・加工が可能なプログラミング言語です。</p>
+
+
+
+<p class="wp-block-paragraph">誰もがオンチェーンデータをリアルタイムに分析・可視化することができ、作成したグラフをダッシュボードとしてまとめたり、Duneのコミュニティ内で公開したりすることができます。</p>
+
+
+
+<figure class="wp-block-embed"><div class="wp-block-embed__wrapper">
+https://dune.com/home
+</div></figure>
+
+
+
+<h4 class="is-style-section_ttl wp-block-heading">Flipside Crypto</h4>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoは様々な暗号プロジェクトに対して、オンチェーン分析によって取得したインサイトを、コミュニティー内に共有することのできるブロックチェーン分析プラットフォームです。</p>
+
+
+
+<p class="wp-block-paragraph">分析者はFlipside Cryptoのプラットフォーム上で提示される課題に対して、SQLクエリを使用したデータ分析とダッシュボード作成によって回答し、バウンティ（懸賞金）を得ることができます。</p>
+
+
+
+<figure class="wp-block-embed"><div class="wp-block-embed__wrapper">
+https://flipsidecrypto.xyz/
+</div></figure>
+
+
+
+<h2 class="wp-block-heading">まとめ</h2>
+
+
+
+<p class="wp-block-paragraph">この記事では、オンチェーン分析をこれから始める方や興味のある方に向けて、分析を始めるにあたっての基礎知識とおすすめの分析プラットフォームについて紹介しました。</p>
+
+
+
+<p class="wp-block-paragraph">重要なポイントを以下にまとめます。</p>
+
+
+
+<ul class="wp-block-list"><li><strong>オンチェーン分析とは、ブロックチェーン上に記録されて公開された取引（トランザクション）に対する分析のことです。</strong></li><li><strong>オンチェーン分析では、暗号資産・NFT・DAOなどの各ブロックチェーンプロジェクトの重要指標を分析し、意思決定や市場動向をリアルタイムで知ることができます。</strong></li><li><strong>オンチェーン分析は、ブロックチェーンエクスプローラーや分析プラットフォームを利用することで始めることができます。</strong></li></ul>
+
+
+
+<p class="wp-block-paragraph">その他の記事で各プラットフォームの紹介や最新のブロックチェーン情報を解説していますので、ぜひチェックしてみてください。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/onchain-analysis/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">80</post-id>	</item>
+		<item>
+		<title>ブロックチェーン分析で稼ぐ？Flipside Cryptoで暗号資産を獲得しよう</title>
+		<link>http://fungibleanalyst.com/howtouse-flipsidecrypto/</link>
+					<comments>http://fungibleanalyst.com/howtouse-flipsidecrypto/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Mon, 01 Aug 2022 09:00:00 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=89</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/icatch.png?fit=1024%2C508" class="webfeedsFeaturedVisual" /></p>この記事ではブロックチェーンデータの分析プラットフォームの1つであるFlipside Cryptoの概要と使い方について紹介します。その他の分析プラットフォームについては以下の記事でまとめていますので、読んでみてください [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/icatch.png?fit=1024%2C508" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">この記事ではブロックチェーンデータの分析プラットフォームの1つであるFlipside Cryptoの概要と使い方について紹介します。その他の分析プラットフォームについては以下の記事でまとめていますので、読んでみてください。</p>
+
+
+<div class="swell-block-postLink" data-style="card">			<div class="p-blogCard -internal" data-type="type1" data-onclick="clickLink">
+				<div class="p-blogCard__inner">
+					<span class="p-blogCard__caption">あわせて読みたい</span>
+					<div class="p-blogCard__thumb c-postThumb"><figure class="c-postThumb__figure"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-17-11.47.19.png?fit=300%2C169&#038;ssl=1" alt="" class="c-postThumb__img u-obf-cover" width="320" height="180"></figure></div>					<div class="p-blogCard__body">
+						<a class="p-blogCard__title" href="https://fungibleanalyst.com/analysis-platform/">ブロックチェーンデータ分析プラットフォーム5選</a>
+						<span class="p-blogCard__excerpt">ブロックチェーン上のトランザクションデータは誰もが取得可能であり、膨大なトランザクションデータの活用方法は様々です。今回はブロックチェーンデータ分析に注目し&#8230;</span>					</div>
+				</div>
+			</div>
+		</div>
+
+
+<p class="wp-block-paragraph">暗号資産やNFTなどブロックチェーンを使用したサービスの流行とともに日々のトランザクションは指数関数的に増加しています。各ブロックチェーンコミュニティはオンチェーン上のユーザーがどのように行動し、次のタイミングで何が起こるのかを理解したいものの、大量のトランザクションデータから必要なインサイトを得ることは容易ではありません。</p>
+
+
+
+<p class="wp-block-paragraph">ブロックチェーン分析プラットフォームFlipside Cryptoでは、トランザクションの背後にあるインサイトを得るために、懸賞金付きのバウンティプログラムを用意し、一般のデータサイエンティストやアナリストに分析ツールとブロックチェーンデータを提供しています。</p>
+
+
+
+<h2 class="wp-block-heading">Flipside Cryptoとは</h2>
+
+
+
+<figure class="wp-block-image size-large is-resized is-style-default"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Title-1024x538.png?resize=1024%2C538&#038;ssl=1" alt="" class="wp-image-331" width="1024" height="538" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Title.png?resize=1024%2C538 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Title.png?resize=300%2C158 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Title.png?resize=768%2C403 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Title.png?w=1200 1200w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://flipsidecrypto.xyz/" target="_blank" rel="noreferrer noopener">https://flipsidecrypto.xyz/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoは様々な暗号プロジェクトに対して、オンチェーン分析によって取得したインサイトを、コミュニティー内に共有することのできるブロックチェーン分析プラットフォームです。分析者はFlipside Cryptoのプラットフォーム上で提示される課題に対して、SQLクエリを使用したデータ分析とダッシュボード作成によって回答し、バウンティ（懸賞金）を得ることができます。分析者はバウンティのために質の高いデータ分析を行い、各暗号プロジェクトは成長のためのインサイトを迅速に得ることができる双方にメリットのある仕組みとなっています。</p>
+
+
+
+<h2 class="wp-block-heading">コンテンツ紹介</h2>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoには<strong>「バウンティで稼ぐ」、「データを探索する」、「コミュニティに参加する」</strong>の大きく3つのコンテンツが用意されており、全てのコンテンツを無料で使用することができます。以下ではそれぞれのコンテンツについて紹介します。</p>
+
+
+
+<h3 class="wp-block-heading">バウンティで稼ぐ</h3>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoの最大の特徴はオンチェーン分析によってバウンティ（懸賞金）を得られることでしょう。EthereumやSolanaなどの各種のブロックチェーンプロジェクトは、大量のトランザクションの中で何が起きているのかを知りたいものの、洞察を得るのは容易ではありません。そこで、各プロジェクトは懸賞金を用意し、彼らが必要としている情報に対してデータからインサイトを取得しダッシュボードを作成したした分析者に対して、暗号資産による懸賞金を支払っています。</p>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoのプラットフォーム上では常時複数のバウンティが提示されており、誰もがブロックチェーンプロジェクトの課題に取り組むことができます。バウンティは課題の難易度に合わせてBeginner（初級）・ Intermediate（中級）・ Advances（上級）の3段階に区分されており、Intermediateの課題にチャレンジするためにはBeginnerのバウンティを3回以上クリアする必要があります。さらにAdvancesへのチャレンジは10回以上のバウンティの完了と2回以上のグランプリになる必要があります。最初はBeginnerのバウンティから取り組んでみましょう。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="784" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定3-1024x784.png?resize=1024%2C784&#038;ssl=1" alt="" class="wp-image-306" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定3.png?resize=1024%2C784 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定3.png?resize=300%2C230 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定3.png?resize=768%2C588 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定3.png?w=1397 1397w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://flipsidecrypto.xyz/earn" target="_blank" rel="noreferrer noopener">https://flipsidecrypto.xyz/earn</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">それでは実際にどのようなバウンティがあるのかを見てみましょう。本記事の執筆時点では、Beginner（初級）レベルで5つのバウンティが出ていました。内訳はEthereumが2つ、Polygonが1つ、Solanaが1つ、Flipsideが1つとなっており、懸賞金が付与されるバウンティはPolygonとなっています。</p>
+
+
+
+<p class="wp-block-paragraph">具体的にどのような課題がでているのでしょうか、Polygonのバウンティの内容をまとめます。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="803" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定2-1024x803.png?resize=1024%2C803&#038;ssl=1" alt="" class="wp-image-307" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定2.png?resize=1024%2C803 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定2.png?resize=300%2C235 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定2.png?resize=768%2C602 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/名称未設定2.png?w=1364 1364w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://flipsidecrypto.xyz/drops/bridger-destinations-d65a3b" target="_blank" rel="noreferrer noopener">https://flipsidecrypto.xyz/drops/bridger-destinations-d65a3b</a></figcaption></figure>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><span class="swl-cell-bg has-swl-main-background-color" data-text-color="white" aria-hidden="true">&nbsp;</span><strong>課題</strong></td><td><strong>EthereumからPolygonへブリッジした人はどこに行くのか</strong></td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span data-icon-size="l" data-icon-type="bg" class="swl-cell-bg has-swl-main-background-color" data-text-color="white" aria-hidden="true">&nbsp;</span>懸賞金</strong></td><td>75 USDC（0%-150%評価によって変動）</td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-main-background-color" data-text-color="white" aria-hidden="true">&nbsp;</span>レベル</strong></td><td>Beginner（初級）</td></tr><tr><td class="has-text-align-center" data-align="center" data-has-cell-bg="1" data-text-color="white"><strong><span class="swl-cell-bg has-swl-main-background-color" data-text-color="white" aria-hidden="true">&nbsp;</span>提出可能数</strong></td><td>4</td></tr></tbody></table><figcaption>バウンティの要約</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">課題にあるブリッジとは、ある暗号資産を異なるブロックチェーンで利用するための切り替え作業のことです。ブロックチェーンブリッジによってEthereumからPolygonにやってきた人が、Polygonのブロックチェーン上で何をするのかを突き止めるというのが今回のテーマです。</p>
+
+
+
+<p class="wp-block-paragraph">今回の懸賞金は75USDCと設定されており、ステーブルコインであるUSDコインを得ることができます。また、提出物に対する採点結果によって得られる懸賞金の額が0%-150%の幅で決定されます。なお提出可能なダッシュボードは4つまでとなっています。</p>
+
+
+
+<p class="wp-block-paragraph">本課題に対するデータ分析によってインサイトが得られれば、Polygonのコミュニティーはブリッジしたユーザーに対して、ブロックチェーン上のサービスをレコメンドしたり、サービスの拡張といった意思決定ができるかもしれません。このように分析者はブロックチェーンプロジェクトが必要としている情報をデータ分析によって明らかにすることで、報酬を貰いながらプロジェクトへ貢献することができます。</p>
+
+
+
+<h3 class="wp-block-heading">データを探索する</h3>
+
+
+
+<p class="wp-block-paragraph">ここからはブロックチェーンからどのようにデータ抽出・データ分析するのかについて、Flipside Cryptoのプラットフォームの使い方を見ていきましょう。主な特徴は以下です。</p>
+
+
+
+<div class="wp-block-group is-style-big_icon_good"><div class="wp-block-group__inner-container">
+<ul class="wp-block-list"><li>複数のブロックチェーンデータに無料でアクセスできる</li><li>CSVまたは自動生成されたAPIエンドポイントでデータをエクスポートできる</li><li>コーディングとグラフ作成を統合した分析ツールを使用しダッシュボードを共有できる</li></ul>
+</div></div>
+
+
+
+<h4 class="wp-block-heading">利用可能なブロックチェーン</h4>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoでは現在以下のブロックチェーンプロジェクトにアクセスできます。</p>
+
+
+
+<p class="wp-block-paragraph">Flow, Ethereum, Aave, Uniswap V3, Optimism, Arbitrum, Avalanche, Binance Smart Chain (BSC), Osmosis, Polygon, Solana, Algorand, THORChain, SushiSwap, Harmony, NEAR, Terra, Mirror, Anchor, Astroport, Terraswap, Tokenflow &#8211; Ethereum, Tokenflow &#8211; Starknet</p>
+
+
+
+<h4 class="wp-block-heading">アカウント作成</h4>
+
+
+
+<p class="wp-block-paragraph">アカウントを持っていない人はこちらでアカウント作成を行なってください。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="557" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21-1024x557.png?resize=1024%2C557&#038;ssl=1" alt="" class="wp-image-339" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21.png?resize=1024%2C557 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21.png?resize=300%2C163 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21.png?resize=768%2C418 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21.png?resize=1536%2C836 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/スクリーンショット-2022-08-07-7.31.21.png?w=1908 1908w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<p class="wp-block-paragraph"><a href="https://flipsidecrypto.xyz/">トップページ</a>右上のSign Inからユーザー登録画面を表示します。ユーザーネーム、メールアドレス、パスワードを入力しContinueを押します。その後、自身のメールアドレス宛にアカウント確認用のリンクが送られてくるため、リンク先のページに移ることでアカウントをアクティブにします。また、上記のような画面が表示された場合は、Acceptを押してください。次回からはユーザー名とパスワードでログインが可能となります。</p>
+
+
+
+<h4 class="wp-block-heading">データ抽出</h4>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoのデータ分析は基本的なSQLの知識があれば十分です。クエリによるデータ選択・加工を行い、テーブル形式でデータをエクスポートすることができます。また、SQLに詳しくない人に対しては得られた分析結果を説明するというコンテンツバウンティもあるため、どのような人でもプラットフォームに参加することができます。</p>
+
+
+
+<p class="wp-block-paragraph">それでは実際のワークスペースを見てみましょう。上段にはSQLクエリを記述するためのコードブロックがあり、下段にはクエリの実行結果がテーブル形式で表示されます。ここではPolygonの過去1ヶ月のトランザクション数を1日ごとにカウントしています。テーブル定義の詳細は<a href="https://docs.flipsidecrypto.com/our-data/tables/polygon-tables/polygon-transactions">公式ドキュメント</a>から確認できます。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="735" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1-1024x735.png?resize=1024%2C735&#038;ssl=1" alt="" class="wp-image-321" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1.png?resize=1024%2C735 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1.png?resize=300%2C215 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1.png?resize=768%2C551 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1.png?resize=1536%2C1103 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/SQL-1.png?w=1702 1702w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<h4 class="wp-block-heading">グラフ作成</h4>
+
+
+
+<p class="wp-block-paragraph">データが抽出できたらグラフを作成します。先ほどのクエリ実行結果の右側にあるNew Chartからグラフ作成用のページに移動します。グラフタイプは棒グラフや折れ線グラフなどの基本的なものから、時系列のアニメーショングラフなど高度なグラフが選択可能です。今回はエリアチャートでグラフを作成してみます。軸とラベルを設定し保存するだけで簡単に描画することができました。</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://lh6.googleusercontent.com/QEOzmrbQF7GLJIkybDO3fAmHM0rxMEsDvBNP8fsupr5EjzhXfVLKyuEaATePaMqfQj0SEkdf5pppDFLQUkNu51SaR1pOrvtnqYjRc3flwbEkVgVKVFzv_Q9Iu3-MbC7KXJs4a4ZpGxr8DbHJe8jucMU" alt=""/></figure>
+
+
+
+<h4 class="wp-block-heading">ダッシュボード作成</h4>
+
+
+
+<p class="wp-block-paragraph">最後にダッシュボードを作成します。グラフ編集画面上部のAdd to Dashboardから作成したグラフをダッシュボードに追加できます。その他、抽出したデータテーブルの追加やダッシュボードの説明が設定できます。公開したダッシュボードは<a href="https://app.flipsidecrypto.com/dashboard/sample-dashborad-r8uyoJ" target="_blank" rel="noreferrer noopener">こちら</a>で確認できるのでみてみてください。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="526" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1-1024x526.png?resize=1024%2C526&#038;ssl=1" alt="" class="wp-image-324" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1.png?resize=1024%2C526 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1.png?resize=300%2C154 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1.png?resize=768%2C395 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1.png?resize=1536%2C789 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/08/Dashborad-1.png?resize=2048%2C1053 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption><a href="https://app.flipsidecrypto.com/dashboard/sample-dashborad-r8uyoJ">Dashboard</a></figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">コミュニティに参加する</h3>
+
+
+
+<p class="wp-block-paragraph">Flipside Cryptoでは、現在までで約6万人の分析者がバウンティプログラムに参加しており、ブロックチェーン分析プラットフォームとして日々成長しています。バウンティプログラムにおける分析上の課題を解決するための学習や、メンバー間のコラボレーションを可能とするために、Flipside Cryptoのコミュニティが作成されています。コミュニティは<a rel="noreferrer noopener" href="https://discord.gg/ZmU3jQuu6W" target="_blank">Discord</a>上で形成されており、誰でも自由に参加することができます。また、<a href="https://twitter.com/flipsidecrypto">Twitter</a>では新着バウンティの情報が共有されるためチェックしておくといいでしょう。</p>
+
+
+
+<h2 class="wp-block-heading">分析して稼ごう</h2>
+
+
+
+<p class="wp-block-paragraph">ここまでブロックチェーンデータ分析プラットフォーFlipsideCryptoの概要と使用方法について解説しました。分析して稼げるバウンティプロジェクトに興味が湧いたのではないでしょうか。また、バウンティ以外にも、さまざまなブロックチェーンの分析が可能であり、ダッシュボード作成まで簡単に実施できるのがわかったかと思います。</p>
+
+
+
+<p class="wp-block-paragraph">早速Flipside Cryptoのプラットフォーム上で、独自の切り口でデータ分析を行い、ダッシュボードを作成してみてはいかがでしょうか。新たな気づきや発見があるかもしれません。</p>
+
+
+
+<p class="wp-block-paragraph">今後も注目すべきバウンティプログラムや新機能の追加があった際は、こちらで情報を発信していきたいと思います。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/howtouse-flipsidecrypto/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">89</post-id>	</item>
+		<item>
+		<title>Web3の命ウォレットアドレスが絵文字に？Nansenを使ったデータ分析</title>
+		<link>http://fungibleanalyst.com/howtouse-nansen/</link>
+					<comments>http://fungibleanalyst.com/howtouse-nansen/#respond</comments>
+		
+		<dc:creator><![CDATA[TATSUKI SATO]]></dc:creator>
+		<pubDate>Thu, 21 Jul 2022 15:14:18 +0000</pubDate>
+				<category><![CDATA[分析手法]]></category>
+		<guid isPermaLink="false">https://fungibleanalyst.com/?p=242</guid>
+
+					<description><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/名称未設定2-5.png?fit=1024%2C538" class="webfeedsFeaturedVisual" /></p>この記事ではブロックチェーンデータの分析プラットフォームであるNansenの概要と使い方について紹介します。その他の分析プラットフォームについてはブロックチェーンデータ分析プラットフォーム5選でまとめてあります。 データ [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><img src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/名称未設定2-5.png?fit=1024%2C538" class="webfeedsFeaturedVisual" /></p>
+<p class="wp-block-paragraph">この記事ではブロックチェーンデータの分析プラットフォームであるNansenの概要と使い方について紹介します。その他の分析プラットフォームについては<a rel="noreferrer noopener" href="http://fungibleanalyst.com/analysis-platform/" target="_blank">ブロックチェーンデータ分析プラットフォーム5選</a>でまとめてあります。</p>
+
+
+
+<p class="wp-block-paragraph">データの暗号化とシステムの分散化というブロックチェーン技術の誕生によって、暗号資産取引やNFT購入などのトランザクションデータを自由に誰もがアクセス可能となりました。一方でトランザクションの背景にある取引者の属性や行動が見えにくくなってしまいました。では、日々蓄積されるブロックチェーン上のトランザクションデータから、取引に関するインサイトは得られないのでしょうか？</p>
+
+
+
+<p class="wp-block-paragraph">ブロックチェーン分析プラットフォームNansenでは、トランザクションの背後にあるインサイトを得るために独自のアルゴリズムでブロックチェーンを解析し、リアルタイムでオンチェーンデータを提供しています。ここからはNansenについて詳しく解説していきます。</p>
+
+
+
+<h2 class="wp-block-heading">Nansenとは</h2>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="512" height="181" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/image-11.png?resize=512%2C181" alt="" class="wp-image-111" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/image-11.png?w=512 512w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/image-11.png?resize=300%2C106 300w" sizes="(max-width: 512px) 100vw, 512px" data-recalc-dims="1" /><figcaption><a href="https://www.nansen.ai/" target="_blank" rel="noreferrer noopener">https://www.nansen.ai/</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Nansenは数百万種類のウォレットアドレスを扱うことのできるブロックチェーン分析プラットフォームです。ノルウェーの探検家<a href="https://en.wikipedia.org/wiki/Fridtjof_Nansen">Fridtjof Nansen</a>（フリチョフ・ナンセン）にちなんでこの名前がつけられています。Nansenの最大の特徴は各ウォレットアドレスにラベルと絵文字でタグ付けを行っている点です。分析者はトランザクションの追跡や調査を、このウォレットラベルを用いることで簡単に実施できるようになります。</p>
+
+
+
+<h3 class="wp-block-heading">Wallet Labelsでトレーダーをラベリング</h3>
+
+
+
+<p class="wp-block-paragraph">NansenのユニークなサービスとしてWallet Labelsがあります。Wallet Labelsとはウォレットアドレスにラベルと絵文字でタグをつけて識別する方法であり、大口のトレーダやNFTコレクターをの動向をチェックすることができます。Wallet Labelsの作成はGoogle Cloud Platform上で実施されており、大量のトランザクションデータに対して機械学習を適用し、取引を実行するユーザーのタイプを推論しています。</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><td><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f916.png" alt="🤖" class="wp-smiley" style="height: 1em; max-height: 1em;" /></td><td>スマートコントラクト</td></tr><tr><td><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f3e6.png" alt="🏦" class="wp-smiley" style="height: 1em; max-height: 1em;" /></td><td>取引所でのトレード</td></tr><tr><td><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f913.png" alt="🤓" class="wp-smiley" style="height: 1em; max-height: 1em;" /></td><td>大口のトレーダー、クリエイター、公的機関</td></tr><tr><td><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/26cf.png" alt="⛏" class="wp-smiley" style="height: 1em; max-height: 1em;" /></td><td>マイニング</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">下の画像のように各コントラクトの名前の初めに<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f916.png" alt="🤖" class="wp-smiley" style="height: 1em; max-height: 1em;" />や<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f3e6.png" alt="🏦" class="wp-smiley" style="height: 1em; max-height: 1em;" />の絵文字がついていることがわかると思います。</p>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/null.png?resize=601%2C289&#038;ssl=1" alt="" width="601" height="289" title="" data-recalc-dims="1"/><figcaption><a href="https://www.nansen.ai/guides/wallet-labels-emojis-what-do-they-mean">https://www.nansen.ai/guides/wallet-labels-emojis-what-do-they-mean</a></figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">4つの料金プラン</h3>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/null-1.png?ssl=1" alt="" title="" data-recalc-dims="1"/><figcaption><a href="https://www.nansen.ai/plan" target="_blank" rel="noreferrer noopener">https://www.nansen.ai/plan</a></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Nansenでは4つの料金プランがあります。有料のStandardプランについては、7日間のトライアル期間が用意されています。</p>
+
+
+
+<p class="wp-block-paragraph"><b>Liteプラン</b><br>アカウント作成時はLiteプランとして登録されます。無料でいくつかのサービスは利用できますが、各ウォレットの詳細情報を探索する際はStandardプランへのアップグレードをお勧めします。</p>
+
+
+
+<p class="wp-block-paragraph"><b>Standardプラン</b><br>Nansenのほとんどのサービスが使用できます。ウォレットごとの詳細データが取得できるため、インサイトを得るには十分な分析ができるはずです。</p>
+
+
+
+<p class="wp-block-paragraph"><b>VIPプラン</b><br>データをCSVファイルとしてエクスポートする場合は、VIPプランへのアップグレードが必要です。新たなサービスへのアーリーアクセスも可能となります。</p>
+
+
+
+<p class="wp-block-paragraph"><b>Alphaプラン</b><br>Nansenのハイエンドなプランでは、プライベートコミュニティに参加することが可能となります。</p>
+
+
+
+<h3 class="wp-block-heading">10種類のブロックチェーン分析が可能</h3>
+
+
+
+<div class="wp-block-group is-row is-content-justification-center is-nowrap is-layout-flex wp-container-core-group-is-layout-d05cb3ef wp-block-group-is-layout-flex">
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-9.32.34.png?resize=300%2C329&#038;ssl=1" alt="" class="wp-image-253" width="300" height="329" data-recalc-dims="1" /></figure>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-9.32.34のコピー.png?resize=300%2C329&#038;ssl=1" alt="" class="wp-image-254" width="300" height="329" data-recalc-dims="1" /></figure>
+</div>
+
+
+
+<p class="wp-block-paragraph">Nansenでは上記の10種類のブロックチェーンを扱うことができます。NFTスニーカーを購入するSTEPNで有名となったSolanaブロックチェーンなど、NFTエコシステムが盛んなパブリックチェーンを扱える点は嬉しい点です。今後も利用可能なブロックチェーンは順次拡大していくでしょう。</p>
+
+
+
+<h2 class="wp-block-heading">Nansenの使用方法</h2>
+
+
+
+<p class="wp-block-paragraph">ここからはNansenの分析プラットフォームの使用方法について説明します。</p>
+
+
+
+<p class="wp-block-paragraph">今回は無料のLiteプランで利用可能な機能と有料プランで利用できる注目の機能を紹介します。無料の範囲だと制限が多く、欲しい情報が得られない場合はプランをアップグレードすることを検討すべきかもしれません。</p>
+
+
+
+<h3 class="wp-block-heading">アカウント作成</h3>
+
+
+
+<p class="wp-block-paragraph">はじめにアカウントを作成します。</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://pro.nansen.ai/auth/signup">Sign up</a>ページからメールアドレスを入力しSign upを押します。その後、自身のメールアドレス宛にログイン用のリンクが送られてくるため、リンク先のページでパスワードを設定します。次回からはユーザー名とパスワードでログインが可能となります。</p>
+
+
+
+<div class="wp-block-group is-row is-nowrap is-layout-flex wp-container-core-group-is-layout-8f761849 wp-block-group-is-layout-flex">
+<figure class="wp-block-image size-large"><img decoding="async" width="837" height="1024" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.12.48-837x1024.png?resize=837%2C1024&#038;ssl=1" alt="" class="wp-image-255" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.12.48.png?resize=837%2C1024 837w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.12.48.png?resize=245%2C300 245w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.12.48.png?resize=768%2C939 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.12.48.png?w=1246 1246w" sizes="(max-width: 837px) 100vw, 837px" data-recalc-dims="1" /><figcaption>サインアップページ</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="837" height="1024" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.14.53-837x1024.png?resize=837%2C1024&#038;ssl=1" alt="" class="wp-image-256" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.14.53.png?resize=837%2C1024 837w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.14.53.png?resize=245%2C300 245w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.14.53.png?resize=768%2C939 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-19-22.14.53.png?w=1246 1246w" sizes="(max-width: 837px) 100vw, 837px" data-recalc-dims="1" /><figcaption>パスワード設定ページ</figcaption></figure>
+</div>
+
+
+
+<p class="wp-block-paragraph">ログイン後、ホーム画面右上のAccount Settingsから自身の現在のプランが確認できます。初めはLiteプランとして登録されており、画面中央の「Click here」からプランのアップグレードが可能です。</p>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/null-4.png?resize=900%2C475&#038;ssl=1" alt="" width="900" height="475" title="" data-recalc-dims="1"/></figure>
+
+
+
+<h3 class="wp-block-heading">①NFT取引データを可視化してみよう（Lite）</h3>
+
+
+
+<p class="wp-block-paragraph">NFT取引に関するデータの概要はNFT Paradise、各NFTの詳細はNFT God Modeで確認できます。</p>
+
+
+
+<p class="wp-block-paragraph">直近のNFT取引の動向はNFT Paradiseでチェックできます。OpenSeaにおけるNFTの売買情報から、指定期間における取引ボリュームやマーケットキャップを確認できます。それでは直近1週間で取引ボリュームの多い上位の5件のNFTプロジェクトを見てみましょう。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="363" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.14.40-1024x363.png?resize=1024%2C363&#038;ssl=1" alt="" class="wp-image-257" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.14.40.png?resize=1024%2C363 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.14.40.png?resize=300%2C106 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.14.40.png?resize=768%2C272 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.14.40.png?w=1159 1159w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption>NFT Paradise</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">やはりNFTアートとして初めて作成されたCryptoPunksの取引ボリュームが最多です。いまだに人気が衰えず取引が活発であることがわかると思います。そのほか猿のキャラクターで有名なMutant Ape Yacht ClubやフクロウをモチーフにしたMoonbirdsがNFTアート取引では人気ですね。また、2位にランクインしているのはメタバースの領域で圧倒的な人気を誇るOthersideの土地取引となっています。Play to Earnとして有名なSTEPNのNFTスニーカーの取引も多いことがわかります。</p>
+
+
+
+<p class="wp-block-paragraph">各NFTプロジェクトを深ぼるにはNFT God Modeが使えます。1日ごとの売上とボリュームが時系列で確認できます。その他トランザクションに関する情報が確認できます。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="701" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.33.37-1024x701.png?resize=1024%2C701&#038;ssl=1" alt="" class="wp-image-258" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.33.37.png?resize=1024%2C701 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.33.37.png?resize=300%2C205 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.33.37.png?resize=768%2C526 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-22-16.33.37.png?w=1354 1354w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /><figcaption>NFT God ModeにおけるCryptoPunksのダッシュボード</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">②Stablecoinデータを可視化してみよう（Lite）</h3>
+
+
+
+<p class="wp-block-paragraph">Liteプランで確認可能なダッシュボードとしてStablecoin Masterがあり、ステーブルコインごとのトランザクションやマーケットごとの取引量をみることができます。</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="596" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23-1024x596.png?resize=1024%2C596&#038;ssl=1" alt="" class="wp-image-259" srcset="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23.png?resize=1024%2C596 1024w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23.png?resize=300%2C175 300w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23.png?resize=768%2C447 768w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23.png?resize=1536%2C894 1536w, https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/スクリーンショット-2022-07-21-10.43.23.png?resize=2048%2C1191 2048w" sizes="(max-width: 1000px) 100vw, 1000px" data-recalc-dims="1" /></figure>
+
+
+
+<p class="wp-block-paragraph">左のチャートは取引所におけるステーブルコインの米ドル残高を表しています。例えば、Binance取引所には255億ドル相当のステーブルコインを保有していることがわかります。また、過去7日間における収支についてもも見ることができます。取引所に流入したステーブルコインの純額です。つまり、取引所に流入しているステーブルコインの価値から、取引所から流出したステーブルコインの価値を差し引いたものを示しています。バーがグリーンの場合は、取引所に入るステーブルコインの価値が多いことを意味します。バーが赤の場合、取引所から出るステーブルコインの価値が多いことを意味します。右の棒グラフは日々のステーブルコインの流入量（緑）と流出量（赤）を時系列で表しています。</p>
+
+
+
+<h3 class="wp-block-heading">③Smart Moneyで大口トレーダーの取引データを探索しよう（Standard）</h3>
+
+
+
+<p class="wp-block-paragraph">Smart Moneyのセグメントでは、ブロックチェーン取引において大きな利益をあげているトレーダやNFTを多く持つホルダーの情報を探索することができます。ブロックチェーンでは取引者の属性情報そのものは取得できませんが、NansenのWhallet Labelsの機能によって、大口トレーダーや機関投資家のラベルを発見することができます。</p>
+
+
+
+<p class="wp-block-paragraph">以下の画像はNFT取引において利益を上げている上位のトレーダーをダッシュボード上で表示しています。トレーダー利益はNFTの販売額からガス代やコストを差し引いて計算されています。</p>
+
+
+
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://i0.wp.com/fungibleanalyst.com/wp-content/uploads/2022/07/null-6.png?resize=900%2C431&#038;ssl=1" alt="" width="900" height="431" title="" data-recalc-dims="1"/><figcaption><a href="https://www.nansen.ai/post/smart-money-on-nansen-is-getting-smarter" target="_blank" rel="noreferrer noopener">https://www.nansen.ai/post/smart-money-on-nansen-is-getting-smarter</a></figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">④Smart AlertsでSNS通知を受け取ろう（Standard）</h3>
+
+
+
+<p class="wp-block-paragraph">暗号資産やNFTプロジェクトへの投資を考えているトレーダーにとって、投資のタイミングを理解することが重要だと思います。その場合はNansenのSmart Alertsを使うべきでしょう。Smart Alertsではお気に入りのトークンが指定した条件を満たした場合に、DiscordやSlackなどのSNSへ通知を送ることができます。</p>
+
+
+
+<p class="wp-block-paragraph">例えば、あるNFTプロジェクトにおいて新たなNFTが作成されたタイミングで通知を受け取ることができます。方法はNFTのMinting Leaderboardでお気に入りのミンター（NFTのクリエイター）のアドレスをSmart Alertsのフィールドに設定し、アラート先を指定するだけです。</p>
+
+
+
+<h2 class="wp-block-heading">Nansenでは新たなトークンの追加や機能が拡大中</h2>
+
+
+
+<p class="wp-block-paragraph">ここまでブロックチェーンデータ分析プラットフォームNansenの概要と使用方法について解説しました。様々なオンチェーンデータからインサイトを得られることがわかったのではないでしょうか。また、Wallet Labelsという独自の機能によって、トレーダーやミンターの動向をキャッチアップすることができる点も、非常に強力であると言えます。</p>
+
+
+
+<p class="wp-block-paragraph">無料プランでは使用できるサービスに制限が多いため、十分な情報収集にはStandardプランへのアップグレードが必要でしょう。Standardプランから利用可能なSmart MoneyやSmart Alertsなどのサービスを利用する価値は十分にあると思います。</p>
+
+
+
+<p class="wp-block-paragraph">Nansenは続々と利用可能なサービスやトークンの種類が増えており、今後も注目すべきプラットフォームと言えるでしょう。新たな機能が追加された場合は、こちらで情報を発信していきたいと思っています。</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>http://fungibleanalyst.com/howtouse-nansen/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">242</post-id>	</item>
+	</channel>
+</rss>
